@@ -2,12 +2,12 @@
   <Sidebar>
     <template #top>
       <div class="ss">
-        <div class="sidebar-ad-placeholder" style="margin-top: 25px;">
+        <div class="sidebar-ad-placeholder">
           <a href="https://xxmac.app" target="_blank" rel="noopener sponsored" @click="handleAdClick('alist-xxmac')">
             <img src="/img/ss/xxmac.png" alt="xxmac.app" style="max-width: 80%; height: auto; margin-left: 20px;" />
           </a>
         </div>
-        <div class="sidebar-ad-placeholder" style="margin-top: 25px;">
+        <div class="sidebar-ad-placeholder">
           <a href="https://yun.123pan.cn/member?tabKey=1&productKey=vip&source_page=vip_button" target="_blank" @click="handleAdClick('alist-123pan')">
             <img src="/img/ss/123-left.jpg" alt="123pan" style="max-width: 80%; height: auto; margin-left: 20px;" />
           </a>
@@ -71,7 +71,15 @@ const handleAdClick = async (name: string) => {
   width: 100%;
   display: flex;
   justify-content: flex-end;
-  margin: -12px 0 16px 0;
+  margin-top: 25px;
+
+  & + & {
+    margin-top: 12px;
+  }
+
+  img {
+    display: block;
+  }
 }
 
 .mingdao {
