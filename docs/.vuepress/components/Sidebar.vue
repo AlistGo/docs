@@ -3,7 +3,7 @@
     <template #top>
       <div class="ss">
         <div class="sidebar-ad-placeholder">
-          <a href="https://xxmac.app" target="_blank" rel="noopener sponsored" @click="handleAdClick('alist-xxmac')">
+          <a href="https://xxmac.app?utm_source=alistgo.com" target="_blank" rel="noopener sponsored" @click="handleAdClick('alist-xxmac')">
             <img src="/img/ss/xxmac.png" alt="xxmac.app" style="max-width: 80%; height: auto; margin-left: 20px;" />
           </a>
         </div>
