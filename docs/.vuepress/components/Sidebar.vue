@@ -3,8 +3,8 @@
     <template #top>
       <div class="ss">
         <div class="sidebar-ad-placeholder" style="margin-top: 25px;">
-          <a href="https://doc.hutool.cn/" target="_blank" @click="handleAdClick('alist-hutool')">
-            <img src="/img/ss/hutool.pic.jpg" alt="Hutool" style="max-width: 80%; height: auto; margin-left: 20px;" />
+          <a href="https://xxmac.app" target="_blank" rel="noopener sponsored" @click="handleAdClick('alist-xxmac')">
+            <img src="/img/ss/xxmac.png" alt="xxmac.app" style="max-width: 80%; height: auto; margin-left: 20px;" />
           </a>
         </div>
         <div class="sidebar-ad-placeholder" style="margin-top: 25px;">
