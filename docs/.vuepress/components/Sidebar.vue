@@ -8,8 +8,8 @@
           </a>
         </div>
         <div class="sidebar-ad-placeholder">
-          <a href="https://yun.123pan.cn/member?tabKey=1&productKey=vip&source_page=vip_button" target="_blank" @click="handleAdClick('alist-123pan')">
-            <img src="/img/ss/123-left.png" alt="123pan" style="max-width: 80%; height: auto; margin-left: 20px;" />
+          <a href="https://eazydata.org/" target="_blank" @click="handleAdClick('alist-eazydata')">
+            <img src="/img/ss/eazydata-left.png" alt="123pan" style="max-width: 80%; height: auto; margin-left: 20px;" />
           </a>
         </div>
         <div class="mingdao" v-if="showMingdao">

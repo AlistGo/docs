@@ -6,7 +6,7 @@ const pageData = usePageData()
 const isChinese = computed(() => {
   return pageData.value.path.startsWith("/zh/")
 })
-const backgroundImage = computed(() => isChinese.value ? '/img/ss/123-top-zn.jpg' : '/img/ss/123-top-en.jpg')
+const backgroundImage = computed(() => isChinese.value ? '/img/ss/123-top-zn.png' : '/img/ss/123-top-en.png')
 const jumpUrl = computed(() =>
   isChinese.value
     ? 'https://yun.123pan.cn/member?tabKey=1&productKey=vip&source_page=vip_button'
