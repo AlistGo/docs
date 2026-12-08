@@ -62,6 +62,7 @@ console.log(plat.value)
 let text = {
   down: "Download",
   website: "Website",
+  beta: "New Version Beta",
   service: "Contact customer service if you have any questions",
   qrTip: "Scan QR code to contact customer service"
 }
@@ -83,6 +84,7 @@ if (location.pathname.startsWith("/zh/")) {
   text = {
     down: "下载",
     website: "官网",
+    beta: "新版本内测",
     service: "如有问题联系小客服",
     qrTip: "扫码联系客服"
   }
@@ -99,6 +101,13 @@ function handleSelect(key) {
 
 function openWebsite() {
   window.open("https://desktop.alistgo.com/zh", "_blank")
+}
+
+function openBeta() {
+  window.open(
+    "https://github.com/AlistGo/desktop-release/releases/tag/v4.0.1-beta.1",
+    "_blank"
+  )
 }
 </script>
 
@@ -122,7 +131,11 @@ function openWebsite() {
         <NButton size="large" @click="down" type="info" secondary>{{
           text.down
         }}</NButton>
-      </NButtonGroup></NSpace
+      </NButtonGroup>
+      <NButton class="beta-button" size="large" @click="openBeta">
+        {{ text.beta }}
+      </NButton>
+    </NSpace
     >
     
     <NImage src="/img/guide/desktop.png"></NImage>
@@ -152,6 +165,32 @@ function openWebsite() {
   transform: scale(125%);
   margin-top: 30px;
   margin-bottom: 30px;
+}
+
+.beta-button {
+  --n-color: transparent !important;
+  --n-color-hover: transparent !important;
+  --n-color-pressed: transparent !important;
+  --n-color-focus: transparent !important;
+  --n-border: none !important;
+  --n-border-hover: none !important;
+  --n-border-pressed: none !important;
+  --n-border-focus: none !important;
+  --n-text-color: #fff !important;
+  --n-text-color-hover: #fff !important;
+  --n-text-color-pressed: #fff !important;
+  --n-text-color-focus: #fff !important;
+  background: linear-gradient(90deg, #296bec 0%, #26a3ff 100%) !important;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.beta-button:hover {
+  background: linear-gradient(90deg, #3678f2 0%, #35adff 100%) !important;
+}
+
+.beta-button:active {
+  background: linear-gradient(90deg, #205ed8 0%, #1d91e8 100%) !important;
 }
 
 .customer-service {
