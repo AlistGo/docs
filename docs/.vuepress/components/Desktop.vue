@@ -105,7 +105,7 @@ function openWebsite() {
 
 function openBeta() {
   window.open(
-    "https://github.com/AlistGo/desktop-release/releases/tag/v4.0.1-beta.1",
+    "https://desktop.alistgo.com/zh/beta",
     "_blank"
   )
 }
