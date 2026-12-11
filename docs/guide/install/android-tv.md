@@ -1,0 +1,97 @@
+---
+title: Android TV
+icon: fa-brands fa-android
+order: 6.3
+category:
+  - Guide
+tag:
+  - Install
+  - Guide
+  - Android TV
+  - TV
+sticky: true
+star: true
+---
+
+# Android TV <Badge text="Coming Soon" type="warning" vertical="middle" />
+
+**Alist-TV (Android TV)** is the official open-source living-room cinema poster wall and media center for the Alist ecosystem, built for Android TV, Google TV, TV boxes, and smart projectors.
+
+No separate NAS or server is required out of the box—it bundles a **built-in official Alist v3 core** so you can mount cloud drives via phone QR code scanning and build a 4K cinema poster wall in minutes. Users who already run Alist on a NAS or server can also disable the built-in core or freely combine external Alist instances.
+
+## Download
+
+::: info Release Status
+Official Android TV packages are currently being finalized. Direct download links will be published here once released.
+:::
+
+| Edition / Platform | Architecture | Download |
+| --- | --- | --- |
+| Android TV Package (APK) | ARM64 / ARMv7 | **Coming Soon** |
+
+## Key Features
+
+- **Dual-Mode Architecture**: Ships with an embedded official Alist v3 core to mount 40+ storage providers (Aliyundrive, Quark, 115, Baidu, 123Pan, WebDAV, SMB, and more) with zero external dependencies, while also supporting external Alist servers or hybrid setups.
+- **Instant Mobile QR Pairing**: Scan the on-screen LAN QR code or visit `http://alist-tv.local:18080` with a one-time PIN from your phone browser to add cloud drives, scan-login Quark, pick media folders, and export configuration snapshots—no tedious remote typing.
+- **10-Foot Cinema Poster Wall**: Natively crafted with Jetpack Compose for TV and D-pad navigation, featuring an ambient hero showcase, category filters, automatic cross-drive multi-version aggregation, season/episode browsing, and Continue Watching.
+- **Rate-Limit-Safe Smart Scraper**: Connects to the official stateless metadata acceleration service by default (no TMDB key required), or lets you switch to a self-hosted scraper or direct TMDB API. Prefers local `.nfo`/posters, applies per-source rate limiting, and permanently locks manual match fixes.
+- **Dual-Engine Pro Player & 4K Playback**: Hot-switch between **libmpv** and **Media3 (ExoPlayer)** with hardware/software decoding, playback speed control, embedded/external subtitles, and online subtitle search & download. Automatically refreshes expired Alist 302 direct links and resumes playback seamlessly.
+- **Local Persistence & Snapshot Backup**: Managed via Android TV foreground service with persistent local storage, one-click configuration snapshot backup, and optional lightweight LAN Alist node support.
+
+## Screenshots
+
+::: tip
+Click any screenshot to view it full-screen.
+:::
+
+<div class="tv-gallery">
+  <figure class="tv-shot">
+    <img src="/img/tv/01-home-cinema.webp" alt="Home cinema poster wall" loading="lazy" />
+    <figcaption>Home Cinema Wall: Ambient hero banner, 4K/Atmos badges, Continue Watching, and Recently Added</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/02-library-wall.webp" alt="Media library poster wall" loading="lazy" />
+    <figcaption>Media Library: Category filters, title/cast search, ratings, and source tags</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/03-media-detail-movie.webp" alt="Movie detail page" loading="lazy" />
+    <figcaption>Movie Details: ClearLogo artwork, synopsis, multi-source specs, cast, and Fix Match</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/03b-media-detail-series.webp" alt="TV series detail page" loading="lazy" />
+    <figcaption>TV Series Details: Multi-season switcher, episode thumbnails & descriptions, and next-episode cue</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/04-player-4k-osd.webp" alt="4K player OSD" loading="lazy" />
+    <figcaption>4K Hardware-Decoded Player: Clean, remote-friendly TV OSD controls</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/05-player-subtitles.webp" alt="Subtitle selector and online search" loading="lazy" />
+    <figcaption>Subtitles: Switch embedded or external tracks and search/download subtitles online</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/06-player-decoder.webp" alt="Player engine and decoder switcher" loading="lazy" />
+    <figcaption>Engine & Decoder Hot-Switch: Switch libmpv / Media3, HW/SW decode, speed, and refresh 302 links</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/07-alist-drives.webp" alt="Alist cloud drives browser" loading="lazy" />
+    <figcaption>Direct Drive Browsing: Browse files directly from the built-in Alist v3 core or external Alist servers</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/08-qr-pairing.webp" alt="Phone QR code pairing" loading="lazy" />
+    <figcaption>Mobile QR Pairing: Scan in LAN with a one-time PIN to mount cloud drives and back up snapshots</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/09-settings.webp" alt="Settings and scraper sources" loading="lazy" />
+    <figcaption>Settings: Switch between official accelerated scraper, custom scraper, direct TMDB, and core/player options</figcaption>
+  </figure>
+</div>
+
+## Supported Devices
+
+- Android TV / Google TV smart TVs, set-top boxes, and smart projectors
+- Supports `ARM64` and `ARMv7` architectures with native D-pad remote control navigation
+
+::: tip See Also
+Looking for the tvOS edition? Check out [Apple TV](apple-tv.md).
+:::

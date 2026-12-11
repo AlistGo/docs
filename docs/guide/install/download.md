@@ -402,6 +402,31 @@ star: true
 
 </div>
 
+## Alist TV
+
+<div style="overflow-x: auto;">
+
+<table style="width: 100%; table-layout: fixed;">
+<thead>
+<tr>
+<th style="width: 70%;">Platform</th>
+<th style="width: 30%;">Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/guide/install/android-tv.html">Android TV (Android TV / Google TV)</a></td>
+<td>Coming Soon</td>
+</tr>
+<tr>
+<td><a href="/guide/install/apple-tv.html">Apple TV (tvOS)</a></td>
+<td>Coming Soon</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+
 
 </VersionProvider>
 

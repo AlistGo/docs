@@ -40,3 +40,56 @@ html[data-theme="dark"] .wwads-text {
   transition: box-shadow 0.2s;
   z-index: 1;
 }
+
+.tv-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0 24px;
+}
+
+.tv-shot {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #f6f8fa;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.tv-shot-hero {
+  margin: 16px 0;
+}
+
+.tv-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+.tv-shot figcaption {
+  padding: 10px 12px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #57606a;
+  text-align: center;
+}
+
+html[data-theme="dark"] .tv-shot {
+  background-color: #1f2228;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="dark"] .tv-shot figcaption {
+  color: #b0b8c4;
+}
+
+@media (max-width: 719px) {
+  .tv-gallery {
+    grid-template-columns: 1fr;
+  }
+}

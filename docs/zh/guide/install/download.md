@@ -394,6 +394,31 @@ star: true
 
 </div>
 
+## Alist TV 版
+
+<div style="overflow-x: auto;">
+
+<table style="width: 100%; table-layout: fixed;">
+<thead>
+<tr>
+<th style="width: 70%;">平台</th>
+<th style="width: 30%;">下载</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版（Android TV / Google TV）</a></td>
+<td>敬请期待</td>
+</tr>
+<tr>
+<td><a href="/zh/guide/install/apple-tv.html">Apple TV版（tvOS）</a></td>
+<td>敬请期待</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+
 
 </VersionProvider>
 
