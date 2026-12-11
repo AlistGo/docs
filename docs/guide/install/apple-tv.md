@@ -41,47 +41,55 @@ The Apple TV (`tvOS`) edition is currently under final polish and testing. App S
 
 ## Screenshots
 
-::: info Preview Note
-These screenshots showcase the unified Alist-TV 10-Foot living-room UI and core workflows (partially captured on Android TV; the Apple TV edition shares the same visual design and features with native tvOS Focus Engine, playback, and iCloud backup integration). Click any screenshot to zoom in.
+::: tip
+All screenshots below are captured natively on Apple TV (`tvOS`). Click any image to view it full-screen.
 :::
 
 <figure class="tv-shot tv-shot-hero">
-  <img src="/img/tv/01-home-cinema.webp" alt="Home cinema poster wall" loading="lazy" />
-  <figcaption>Home Cinema Wall: Ambient hero banner, 4K/Atmos badges, Continue Watching, and Recently Added</figcaption>
+  <img src="/img/tv/apple-tv/01-home-cinema.webp" alt="Apple TV home cinema poster wall" loading="lazy" />
+  <figcaption>Home Cinema Wall: Native tvOS glass tab bar, ambient hero banner, 4K/HDR/DTS-HD badges, and Continue Watching</figcaption>
 </figure>
 
 <div class="tv-gallery">
   <figure class="tv-shot">
-    <img src="/img/tv/02-library-wall.webp" alt="Media library poster wall" loading="lazy" />
-    <figcaption>Media Library: Category filters, title/cast search, ratings, and source tags</figcaption>
+    <img src="/img/tv/apple-tv/02-library-wall.webp" alt="Apple TV media library poster wall" loading="lazy" />
+    <figcaption>Media Library: 6-column poster wall, category filters, search bar, and multi-source badges</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/03-media-detail-movie.webp" alt="Movie detail page" loading="lazy" />
-    <figcaption>Movie Details: ClearLogo artwork, synopsis, multi-source specs, cast, and Fix Match</figcaption>
+    <img src="/img/tv/apple-tv/03-media-detail-movie.webp" alt="Apple TV movie detail page" loading="lazy" />
+    <figcaption>Movie Details: ClearLogo artwork, 4K HDR REMUX specs, multi-version switcher, and full cast</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/03b-media-detail-series.webp" alt="TV series detail page" loading="lazy" />
-    <figcaption>TV Series Details: Multi-season switcher, episode thumbnails & descriptions, and next-episode cue</figcaption>
+    <img src="/img/tv/apple-tv/03b-media-detail-series.webp" alt="Apple TV series detail page" loading="lazy" />
+    <figcaption>TV Series Details: Multi-season switcher, episode stills & descriptions, multi-source aggregation, and next-episode cue</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/04-player-4k-osd.webp" alt="4K player OSD" loading="lazy" />
-    <figcaption>4K Player OSD: Clean living-room playback controls and quick toggles</figcaption>
+    <img src="/img/tv/apple-tv/04-player-4k-osd.webp" alt="Apple TV KSPlayer 4K player OSD" loading="lazy" />
+    <figcaption>KSPlayer 4K Player: Metal hardware decoding with a clean Siri Remote OSD bar</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/05-player-subtitles.webp" alt="Subtitle selector and online search" loading="lazy" />
-    <figcaption>Subtitles: Switch embedded or external tracks and search/download subtitles online</figcaption>
+    <img src="/img/tv/apple-tv/05-player-subtitles.webp" alt="Apple TV subtitle drawer" loading="lazy" />
+    <figcaption>Subtitles Drawer: Translucent glass panel for online subtitle search, embedded/external tracks, and delay adjustment</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/07-alist-drives.webp" alt="Alist cloud drives browser" loading="lazy" />
-    <figcaption>Direct Drive Browsing: Browse files directly from the built-in Alist v3 core or external Alist servers</figcaption>
+    <img src="/img/tv/apple-tv/06-player-decoder.webp" alt="Apple TV decoder and speed drawer" loading="lazy" />
+    <figcaption>Decoder & Speed Drawer: Hot-switch Metal HW / FFmpeg SW decode, playback speed, and seamless Alist 302 link refresh</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/08-qr-pairing.webp" alt="Phone QR code pairing" loading="lazy" />
-    <figcaption>Mobile QR Pairing: Scan in LAN with a one-time PIN to mount drives right from your iPhone</figcaption>
+    <img src="/img/tv/apple-tv/07-alist-drives.webp" alt="Apple TV storage browser" loading="lazy" />
+    <figcaption>Direct Storage Browser: Browse cloud drives directly via the built-in Alist v3 core or external Alist servers</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/09-settings.webp" alt="Settings and scraper sources" loading="lazy" />
-    <figcaption>Settings: Configure official accelerated scraper, custom scraper, direct TMDB, and iCloud backup</figcaption>
+    <img src="/img/tv/apple-tv/08-qr-pairing.webp" alt="Apple TV phone QR pairing" loading="lazy" />
+    <figcaption>Mobile QR Pairing: Scan in LAN with a one-time PIN and built-in AES-256 iCloud backup protection</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/apple-tv/09-settings-metadata.webp" alt="Apple TV metadata settings" loading="lazy" />
+    <figcaption>Metadata Settings: Switch between Official Online Metadata (gx.alistgo.com), custom servers, and Local Files Only</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/apple-tv/09b-settings-icloud.webp" alt="Apple TV iCloud backup settings" loading="lazy" />
+    <figcaption>iCloud Encrypted Backup: AES-256-GCM encrypted configuration snapshots with one-click backup and restore</figcaption>
   </figure>
 </div>
 

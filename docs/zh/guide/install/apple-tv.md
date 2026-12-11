@@ -41,47 +41,55 @@ Apple TV（tvOS）版本正在完善与测试中，正式发布后将在此处�
 
 ## 界面预览
 
-::: info 预览说明
-以下截图展示 Alist-TV 统一的客厅 10-Foot 海报墙与核心交互体验（部分画面采集自 Android TV 端；Apple TV 端保持一致的视觉设计与功能体验，并对 tvOS 遥控焦点、播放引擎与 iCloud 容灾进行原生适配）。点击任意截图可放大查看高清细节。
+::: tip
+以下均为 Apple TV (`tvOS`) 原生端实机画面，点击任意截图可放大查看高清细节。
 :::
 
 <figure class="tv-shot tv-shot-hero">
-  <img src="/img/tv/01-home-cinema.webp" alt="首页影院海报墙" loading="lazy" />
-  <figcaption>首页影院海报墙：动态氛围光展台、4K/Atmos 标识、继续观看与最近入库</figcaption>
+  <img src="/img/tv/apple-tv/01-home-cinema.webp" alt="Apple TV 首页影院海报墙" loading="lazy" />
+  <figcaption>首页影院海报墙：tvOS 悬浮毛玻璃导航栏、动态氛围光展台、4K/HDR/DTS-HD 标识与继续观看</figcaption>
 </figure>
 
 <div class="tv-gallery">
   <figure class="tv-shot">
-    <img src="/img/tv/02-library-wall.webp" alt="媒体库海报墙" loading="lazy" />
-    <figcaption>媒体库海报墙：多维分类筛选、片名/演员搜索与来源标签展示</figcaption>
+    <img src="/img/tv/apple-tv/02-library-wall.webp" alt="Apple TV 媒体库海报墙" loading="lazy" />
+    <figcaption>媒体库海报墙：6 列高清海报网格、多维分类筛选、搜索与多源角标</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/03-media-detail-movie.webp" alt="电影详情页" loading="lazy" />
-    <figcaption>电影详情页：ClearLogo 片名、剧情简介、多网盘规格信息、演职员表与修正刮削</figcaption>
+    <img src="/img/tv/apple-tv/03-media-detail-movie.webp" alt="Apple TV 电影详情页" loading="lazy" />
+    <figcaption>电影详情页：ClearLogo 片名、4K HDR REMUX 规格、多版本一键切换与演职员表</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/03b-media-detail-series.webp" alt="剧集详情页" loading="lazy" />
-    <figcaption>剧集详情页：多季切换、分集缩略图与简介、智能续播建议</figcaption>
+    <img src="/img/tv/apple-tv/03b-media-detail-series.webp" alt="Apple TV 剧集详情页" loading="lazy" />
+    <figcaption>剧集详情页：多季切换、分集剧照与简介、多网盘聚合与智能续播建议</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/04-player-4k-osd.webp" alt="4K 播放器界面" loading="lazy" />
-    <figcaption>4K 播放器界面：专为客厅大屏设计的简洁 OSD 控制栏与快捷开关</figcaption>
+    <img src="/img/tv/apple-tv/04-player-4k-osd.webp" alt="Apple TV KSPlayer 4K 播放界面" loading="lazy" />
+    <figcaption>KSPlayer 4K 播放界面：Metal 硬件加速解码与 Siri Remote 简洁 OSD 控制栏</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/05-player-subtitles.webp" alt="字幕选择与在线搜索" loading="lazy" />
-    <figcaption>字幕管理：支持内封/外挂字幕自由切换，以及在线搜索并下载字幕</figcaption>
+    <img src="/img/tv/apple-tv/05-player-subtitles.webp" alt="Apple TV 字幕管理与在线搜索" loading="lazy" />
+    <figcaption>字幕管理抽屉：毛玻璃侧栏支持在线字幕搜索、内封/外挂轨道切换与字幕延迟微调</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/07-alist-drives.webp" alt="网盘文件直览" loading="lazy" />
-    <figcaption>网盘直览：内置 Alist v3 内核或外接 Alist 实例，直接浏览网盘目录文件</figcaption>
+    <img src="/img/tv/apple-tv/06-player-decoder.webp" alt="Apple TV 解码模式与直链刷新" loading="lazy" />
+    <figcaption>解码与倍速抽屉：Metal 硬解 / FFmpeg 软解热切、倍速控制与 Alist 302 直链不断流刷新</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/08-qr-pairing.webp" alt="手机扫码极速挂载" loading="lazy" />
-    <figcaption>手机扫码挂载：局域网扫码 + 一次性安全 PIN 码，iPhone 浏览器一键配置网盘</figcaption>
+    <img src="/img/tv/apple-tv/07-alist-drives.webp" alt="Apple TV 存储源直览" loading="lazy" />
+    <figcaption>存储源直览：内置官方 Alist v3 内核或外接 Alist 实例，直接浏览网盘目录文件</figcaption>
   </figure>
   <figure class="tv-shot">
-    <img src="/img/tv/09-settings.webp" alt="设置与刮削服务器配置" loading="lazy" />
-    <figcaption>设置中心：官方加速刮削源、自定义刮削服务、直连 TMDB 与 iCloud 配置容灾</figcaption>
+    <img src="/img/tv/apple-tv/08-qr-pairing.webp" alt="Apple TV 手机扫码连接" loading="lazy" />
+    <figcaption>扫码连接：局域网扫码 + 一次性 PIN 码极速挂载，内置 AES-256 iCloud 加密容灾保护</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/apple-tv/09-settings-metadata.webp" alt="Apple TV 刮削设置" loading="lazy" />
+    <figcaption>刮削设置：支持官方在线刮削（gx.alistgo.com）、第三方兼容服务与仅本地模式自由切换</figcaption>
+  </figure>
+  <figure class="tv-shot">
+    <img src="/img/tv/apple-tv/09b-settings-icloud.webp" alt="Apple TV iCloud 加密备份" loading="lazy" />
+    <figcaption>iCloud 加密容灾备份：AES-256-GCM 加密配置快照，一键备份与无感恢复</figcaption>
   </figure>
 </div>
 
