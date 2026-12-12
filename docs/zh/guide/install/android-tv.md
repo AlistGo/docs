@@ -13,7 +13,7 @@ sticky: true
 star: true
 ---
 
-# 安卓TV版 <Badge text="敬请期待" type="warning" vertical="middle" />
+# 安卓TV版 <Badge text="v0.1.1" type="tip" vertical="middle" />
 
 **Alist-TV（Android TV 版）** 是 Alist 官方生态面向客厅大屏打造的开源海报墙影视中心，适用于智能电视、电视盒子与智能投影仪等 Android TV / Google TV 设备。
 
@@ -21,13 +21,19 @@ star: true
 
 ## 下载
 
-::: info 发布状态
-Android TV 正式安装包正在打磨与适配中，发布后将在此处提供官方直链下载。
-:::
+当前最新版本：**`v0.1.1`**。请根据你的电视 / 盒子芯片架构与使用模式选择对应安装包：
 
-| 版本 / 平台 | 适用架构 | 下载地址 |
-| --- | --- | --- |
-| Android TV 安装包（APK） | ARM64 / ARMv7 | **敬请期待** |
+| 版本 / 文件名 | 适用架构 | 版本说明 | 大小 | 下载地址 |
+| --- | --- | --- | --- | --- |
+| `AlistTV-v0.1.1-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **推荐**：内置官方 Alist v3 内核，适用于绝大多数新款 64 位智能电视与电视盒子 | 41.5 MB | [立即下载](https://gx.alistgo.com/downloads/AlistTV-v0.1.1-arm64-v8a-release.apk) |
+| `AlistTV-v0.1.1-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | 内置官方 Alist v3 内核，适用于老款 32 位安卓智能电视与电视盒子 | 40.6 MB | [立即下载](https://gx.alistgo.com/downloads/AlistTV-v0.1.1-armeabi-v7a-release.apk) |
+| `AlistTV-v0.1.1-x86_64-release.apk` | x86_64 | 内置官方 Alist v3 内核，适用于 x86 架构电视盒子、安卓模拟机或 x86 设备 | 44.6 MB | [立即下载](https://gx.alistgo.com/downloads/AlistTV-v0.1.1-x86_64-release.apk) |
+| `AlistTV-v0.1.1-storeClient-universal-release.apk` | 全架构通用 (`universal`) | **纯客户端版**：不含内置 Alist 内核，仅外接已有 Alist 服务器，适合 NAS / 软路由用户 | 49.5 MB | [立即下载](https://gx.alistgo.com/downloads/AlistTV-v0.1.1-storeClient-universal-release.apk) |
+
+::: info 版本选择建议
+- **大多数用户优先下载 `arm64-v8a` 版**；如果安装时提示不兼容，改用 `armeabi-v7a` 版即可。
+- **内置内核版 vs 纯客户端版（`storeClient`）**：希望电视独立挂载网盘（开箱即用）请选择前三个内置内核版本；如果已在 NAS 或服务器上运行了 Alist，且不需要电视端内置内核，可选择 `storeClient` 通用版。
+:::
 
 ## 核心特性
 
@@ -95,7 +101,7 @@ Android TV 正式安装包正在打磨与适配中，发布后将在此处提供
 ## 适用设备
 
 - Android TV / Google TV 智能电视、电视盒子、智能投影仪等安卓大屏设备
-- 支持 `ARM64` 与 `ARMv7` 处理器架构，原生适配遥控器方向键操作
+- 支持 `ARM64`、`ARMv7` 与 `x86_64` 处理器架构，原生适配遥控器方向键操作
 
 ::: tip 另请参阅
 如果你使用的是 Apple TV，可查看 [Apple TV版](apple-tv.md)。

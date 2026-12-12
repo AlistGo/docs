@@ -401,14 +401,26 @@ star: true
 <table style="width: 100%; table-layout: fixed;">
 <thead>
 <tr>
-<th style="width: 70%;">平台</th>
+<th style="width: 70%;">平台 / 版本</th>
 <th style="width: 30%;">下载</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版（Android TV / Google TV）</a></td>
-<td>敬请期待</td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.1 (ARM64 / arm64-v8a，内置内核，推荐)</a></td>
+<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-arm64-v8a-release.apk" target="_blank">下载</a></td>
+</tr>
+<tr>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.1 (ARMv7 / armeabi-v7a，内置内核)</a></td>
+<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-armeabi-v7a-release.apk" target="_blank">下载</a></td>
+</tr>
+<tr>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.1 (x86_64，内置内核)</a></td>
+<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-x86_64-release.apk" target="_blank">下载</a></td>
+</tr>
+<tr>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.1 (纯客户端通用版 / storeClient)</a></td>
+<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-storeClient-universal-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
 <td><a href="/zh/guide/install/apple-tv.html">Apple TV版（tvOS）</a></td>

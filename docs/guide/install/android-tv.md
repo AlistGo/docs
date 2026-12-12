@@ -13,7 +13,7 @@ sticky: true
 star: true
 ---
 
-# Android TV <Badge text="Coming Soon" type="warning" vertical="middle" />
+# Android TV <Badge text="v0.1.1" type="tip" vertical="middle" />
 
 **Alist-TV (Android TV)** is the official open-source living-room cinema poster wall and media center for the Alist ecosystem, built for Android TV, Google TV, TV boxes, and smart projectors.
 
@@ -21,13 +21,19 @@ No separate NAS or server is required out of the box—it bundles a **built-in o
 
 ## Download
 
-::: info Release Status
-Official Android TV packages are currently being finalized. Direct download links will be published here once released.
-:::
+Latest version: **`v0.1.1`**. Choose the APK that matches your TV/box CPU architecture and usage mode:
 
-| Edition / Platform | Architecture | Download |
-| --- | --- | --- |
-| Android TV Package (APK) | ARM64 / ARMv7 | **Coming Soon** |
+| Filename | Architecture | Description | Size | Download |
+| --- | --- | --- | --- | --- |
+| `AlistTV-v0.1.1-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **Recommended**: Includes built-in Alist v3 core; for most modern 64-bit Android TVs & TV boxes | 41.5 MB | [Download](https://gx.alistgo.com/downloads/AlistTV-v0.1.1-arm64-v8a-release.apk) |
+| `AlistTV-v0.1.1-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | Includes built-in Alist v3 core; for older 32-bit Android TVs & TV boxes | 40.6 MB | [Download](https://gx.alistgo.com/downloads/AlistTV-v0.1.1-armeabi-v7a-release.apk) |
+| `AlistTV-v0.1.1-x86_64-release.apk` | x86_64 | Includes built-in Alist v3 core; for x86 TV boxes, emulators, or x86_64 devices | 44.6 MB | [Download](https://gx.alistgo.com/downloads/AlistTV-v0.1.1-x86_64-release.apk) |
+| `AlistTV-v0.1.1-storeClient-universal-release.apk` | Universal | **Client-only edition**: Without built-in Alist core; connects to existing external Alist servers (ideal for NAS users) | 49.5 MB | [Download](https://gx.alistgo.com/downloads/AlistTV-v0.1.1-storeClient-universal-release.apk) |
+
+::: info Which APK should I choose?
+- **Most users should pick `arm64-v8a`**; if your device reports an incompatible package, use `armeabi-v7a` instead.
+- **Embedded core vs. `storeClient`**: Pick one of the first three packages if you want out-of-the-box cloud drive mounting directly on your TV. Pick `storeClient-universal` if you already host Alist on a NAS or server and only need a lightweight external client.
+:::
 
 ## Key Features
 
@@ -95,7 +101,7 @@ Click any screenshot to view it full-screen.
 ## Supported Devices
 
 - Android TV / Google TV smart TVs, set-top boxes, and smart projectors
-- Supports `ARM64` and `ARMv7` architectures with native D-pad remote control navigation
+- Supports `ARM64`, `ARMv7`, and `x86_64` architectures with native D-pad remote control navigation
 
 ::: tip See Also
 Looking for the tvOS edition? Check out [Apple TV](apple-tv.md).

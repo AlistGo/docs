@@ -409,14 +409,26 @@ star: true
 <table style="width: 100%; table-layout: fixed;">
 <thead>
 <tr>
-<th style="width: 70%;">Platform</th>
+<th style="width: 70%;">Platform / Edition</th>
 <th style="width: 30%;">Download</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV (Android TV / Google TV)</a></td>
-<td>Coming Soon</td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.1 (ARM64 / arm64-v8a, Embedded Core, Recommended)</a></td>
+<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-arm64-v8a-release.apk" target="_blank">Download</a></td>
+</tr>
+<tr>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.1 (ARMv7 / armeabi-v7a, Embedded Core)</a></td>
+<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-armeabi-v7a-release.apk" target="_blank">Download</a></td>
+</tr>
+<tr>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.1 (x86_64, Embedded Core)</a></td>
+<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-x86_64-release.apk" target="_blank">Download</a></td>
+</tr>
+<tr>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.1 (Universal Client-Only / storeClient)</a></td>
+<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-storeClient-universal-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
 <td><a href="/guide/install/apple-tv.html">Apple TV (tvOS)</a></td>
