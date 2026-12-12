@@ -34,9 +34,14 @@ Official Android TV packages are currently being finalized. Direct download link
 - **Dual-Mode Architecture**: Ships with an embedded official Alist v3 core to mount 40+ storage providers (Aliyundrive, Quark, 115, Baidu, 123Pan, WebDAV, SMB, and more) with zero external dependencies, while also supporting external Alist servers or hybrid setups.
 - **Instant Mobile QR Pairing**: Scan the on-screen LAN QR code or visit `http://alist-tv.local:18080` with a one-time PIN from your phone browser to add cloud drives, scan-login Quark, pick media folders, and export configuration snapshots—no tedious remote typing.
 - **10-Foot Cinema Poster Wall**: Natively crafted with Jetpack Compose for TV and D-pad navigation, featuring an ambient hero showcase, category filters, automatic cross-drive multi-version aggregation, season/episode browsing, and Continue Watching.
-- **Rate-Limit-Safe Smart Scraper**: Connects to the official stateless metadata acceleration service by default (no TMDB key required), or lets you switch to a self-hosted scraper or direct TMDB API. Prefers local `.nfo`/posters, applies per-source rate limiting, and permanently locks manual match fixes.
+- **Rate-Limit-Safe Smart Scraper**: Offers an optional official stateless metadata acceleration service (**paid**, no TMDB key required), while also letting you freely switch to a **self-hosted / custom compatible scraper server**, **direct TMDB API**, or local `.nfo`/poster files. Applies per-source rate limiting and permanently locks manual match fixes.
 - **Dual-Engine Pro Player & 4K Playback**: Hot-switch between **libmpv** and **Media3 (ExoPlayer)** with hardware/software decoding, playback speed control, embedded/external subtitles, and online subtitle search & download. Automatically refreshes expired Alist 302 direct links and resumes playback seamlessly.
 - **Local Persistence & Snapshot Backup**: Managed via Android TV foreground service with persistent local storage, one-click configuration snapshot backup, and optional lightweight LAN Alist node support.
+
+::: tip Scraper Server & Pricing Notice
+- **Official scraping server is paid**: The built-in official metadata acceleration server (no TMDB key required, cached high-speed artwork, etc.) requires a paid plan.
+- **Fully usable without paying**: You can freely configure your own **self-hosted / third-party compatible scraper server**, switch to **direct TMDB API v3** (with your own TMDB API key and optional reverse proxy), or use local `.nfo` and poster files in **Settings → Scraper Server**. All core features—including cloud drive mounting, poster wall browsing, and 4K playback—work normally without paying.
+:::
 
 ## Screenshots
 
@@ -83,7 +88,7 @@ Click any screenshot to view it full-screen.
   </figure>
   <figure class="tv-shot">
     <img src="/img/tv/09-settings.webp" alt="Settings and scraper sources" loading="lazy" />
-    <figcaption>Settings: Switch between official accelerated scraper, custom scraper, direct TMDB, and core/player options</figcaption>
+    <figcaption>Settings: Choose between the official accelerated scraper (paid), a custom scraper server, or direct TMDB, plus player and core options</figcaption>
   </figure>
 </div>
 
