@@ -151,18 +151,6 @@ const handleAdClick = async () => {
   justify-content: center;
 }
 
-.wwads-container {
-  padding-top: 10px !important;
-  padding-bottom: 0 !important;
-  :deep(img) {
-    display: unset;
-    max-width: unset;
-    max-height: unset;
-    margin: unset;
-  }
-  max-width: var(--home-page-width);
-}
-
 .vidhub-new-bgc {
   // width: 100%;
   // max-width: 100%;

@@ -9,15 +9,7 @@
             <span>{{ spStr }}</span>
           </a>
         </div>
-        <!-- <div class="wwads wwads-cn wwads-horizontal" data-id="213" style="width:100% !important;display: none;" v-else>
-        </div> -->
         <ApiSelect v-if="isTool" />
-      </div>
-    </template>
-    <template #contentAfter>
-      <div class="bottom-wwads">
-        <!-- <div class="wwads wwads-cn wwads-horizontal" data-id="213" style="width:90% !important;display: none;" v-if="showMingdao">
-        </div> -->
       </div>
     </template>
   </NormalPage>
@@ -73,12 +65,6 @@ const spStr = computed(() => {
       bottom: 10px;
     }
   }
-}
-
-.bottom-wwads {
-  display: flex;
-  justify-content: center;
-  margin-top: 20px;
 }
 
 .ads-container {
