@@ -1,183 +1,273 @@
 <script setup lang="ts">
 import { usePageData } from "@vuepress/client"
-import { computed } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from "vue"
+
+interface HomeAdItem {
+  id: string
+  statName: string
+  image: string
+  url: string
+  alt: string
+}
 
 const pageData = usePageData()
-const isChinese = computed(() => {
-  return pageData.value.path.startsWith("/zh/")
-})
-const backgroundImage = computed(() => isChinese.value ? '/img/ss/123-top-zn.png' : '/img/ss/123-top-en.png')
-const jumpUrl = computed(() =>
-  isChinese.value
-    ? 'https://yun.123pan.cn/member?tabKey=1&productKey=vip&source_page=vip_button'
-    : 'https://yun.123pan.cn/member?tabKey=1&productKey=vip&source_page=vip_button'
-)
+const isChinese = computed(() => pageData.value.path.startsWith("/zh/"))
 
-console.log('当前图片:', backgroundImage.value)
+const ads = computed<HomeAdItem[]>(() => [
+  {
+    id: "alist-tv",
+    statName: "alist-tv",
+    image: "/img/ss/alisttv-top.webp",
+    url: "https://gx.alistgo.com",
+    alt: isChinese.value ? "AlistTV - 你的片库，大屏开映" : "AlistTV - Cinema Poster Wall for Apple TV & Android TV",
+  },
+  {
+    id: "123pan",
+    statName: "alist-123pan",
+    image: isChinese.value ? "/img/ss/123-top-zn.png" : "/img/ss/123-top-en.png",
+    url: "https://yun.123pan.cn/member?tabKey=1&productKey=vip&source_page=vip_button",
+    alt: isChinese.value ? "123云盘" : "123Pan",
+  },
+])
 
-const handleAdClick = async () => {
-  try {
-    await fetch('https://api.hutool.cn/blade-adv/stats', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        name: "alist-123pan"
-      })
-    });
-  } catch (error) {
-    console.error('广告统计请求失败:', error);
+const AUTOPLAY_INTERVAL_MS = 5000
+const currentIndex = ref(0)
+let timer: ReturnType<typeof setInterval> | null = null
+
+const stopAutoPlay = () => {
+  if (timer !== null) {
+    clearInterval(timer)
+    timer = null
   }
-};
+}
+
+const startAutoPlay = () => {
+  stopAutoPlay()
+  if (ads.value.length <= 1) return
+  timer = setInterval(() => {
+    currentIndex.value = (currentIndex.value + 1) % ads.value.length
+  }, AUTOPLAY_INTERVAL_MS)
+}
+
+const goTo = (index: number) => {
+  const total = ads.value.length
+  if (total === 0) return
+  currentIndex.value = ((index % total) + total) % total
+  startAutoPlay()
+}
+
+const prev = () => goTo(currentIndex.value - 1)
+const next = () => goTo(currentIndex.value + 1)
+
+onMounted(() => {
+  startAutoPlay()
+})
+
+onBeforeUnmount(() => {
+  stopAutoPlay()
+})
+
+const handleAdClick = async (statName: string) => {
+  try {
+    await fetch("https://api.hutool.cn/blade-adv/stats", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      keepalive: true,
+      body: JSON.stringify({
+        name: statName,
+      }),
+    })
+  } catch (error) {
+    console.error("广告统计请求失败:", error)
+  }
+}
 </script>
 
 <template>
   <div class="ads-container">
-    <div class="vidhub-new-bgc">
-      <a :href="jumpUrl" target="_blank" rel="noopener" @click="handleAdClick">
-        <img :src="backgroundImage" :alt="isChinese ? 'VidHub 背景' : 'VidHub Background'" />
-      </a>
+    <div
+      class="ads-carousel"
+      @mouseenter="stopAutoPlay"
+      @mouseleave="startAutoPlay"
+    >
+      <div
+        class="ads-track"
+        :style="{ transform: `translateX(-${currentIndex * 100}%)` }"
+      >
+        <div v-for="ad in ads" :key="ad.id" class="ads-slide">
+          <a
+            :href="ad.url"
+            target="_blank"
+            rel="noopener"
+            @click="handleAdClick(ad.statName)"
+          >
+            <img :src="ad.image" :alt="ad.alt" />
+          </a>
+        </div>
+      </div>
+
+      <template v-if="ads.length > 1">
+        <button
+          type="button"
+          class="ads-nav ads-prev"
+          :aria-label="isChinese ? '上一张广告' : 'Previous banner'"
+          @click.stop="prev"
+        >
+          ‹
+        </button>
+        <button
+          type="button"
+          class="ads-nav ads-next"
+          :aria-label="isChinese ? '下一张广告' : 'Next banner'"
+          @click.stop="next"
+        >
+          ›
+        </button>
+
+        <div class="ads-dots">
+          <button
+            v-for="(ad, index) in ads"
+            :key="ad.id"
+            type="button"
+            class="ads-dot"
+            :class="{ active: index === currentIndex }"
+            :aria-label="ad.alt"
+            @click.stop="goTo(index)"
+          />
+        </div>
+      </template>
     </div>
   </div>
 </template>
 
 <style scoped lang="scss">
-.new_site {
-  display: flex;
-  justify-content: center;
-  margin-top: 10px;
-  font-size: larger;
-  font-weight: bold;
-  border: 1px solid #aaaaaa50;
-  border-radius: 10px;
-  padding: 10px 0;
-  color: #007bff;
-  text-decoration: none;
-}
-.vidhub {
-  width: 100%;
-  height: 150px;
-  background-image: url(/img/ss/vidhub-bg.png);
-  background-size: cover;
-  background-position: right;
-  border-radius: 14px;
-  display: block;
-  padding-right: 4px;
-  @media screen and (max-width: 700px) {
-    height: 160px;
-  }
-  div {
-    display: flex;
-    height: 100%;
-    align-items: center;
-    width: 100%;
-
-    img {
-      height: 60%;
-      width: auto;
-      @media screen and (max-width: 700px) {
-        height: 40%;
-      }
-    }
-    div {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-      width: 100%;
-      .title {
-        color: white;
-        font-weight: bold;
-        font-size: 24px;
-        display: flex;
-        flex-direction: row;
-        justify-content: flex-start;
-        align-items: center;
-        height: auto;
-        padding-bottom: 5px;
-        @media screen and (max-width: 700px) {
-          font-size: medium;
-          word-break: break-all;
-        }
-        .tag {
-          background-color: green;
-          display: inline;
-          border-radius: 40px;
-          padding: 6px;
-          padding-left: 14px;
-          padding-right: 14px;
-          margin-left: 4px;
-          white-space: nowrap;
-        }
-      }
-      .hero {
-        height: auto;
-        color: rgb(194, 193, 193);
-        @media screen and (max-width: 700px) {
-          font-size: small;
-        }
-      }
-    }
-  }
-}
-.ss {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
-  span {
-    font-size: large;
-    font-weight: bold;
-    margin-bottom: 14px;
-  }
-
-  .mingdao {
-    display: flex;
-    justify-content: center;
-
-    a {
-      max-width: min(500px, 100%);
-
-      img {
-        width: 100%;
-      }
-    }
-  }
-}
-
 .ads-container {
   display: flex;
   justify-content: center;
+  padding: 10px 12px 0;
 }
 
-.vidhub-new-bgc {
-  // width: 100%;
-  // max-width: 100%;
-  // 以上为展示图片圆角，暂时先注释
-  margin: 10px auto;
+.ads-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 970px;
   overflow: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: none;
-  height: auto;
   border-radius: 10px;
+  line-height: 0;
+
+  &:hover .ads-nav {
+    opacity: 1;
+  }
 }
-.vidhub-new-bgc img {
+
+.ads-track {
+  display: flex;
   width: 100%;
-  max-height: 200px;
-  height: auto;
-  display: block;
-  object-fit: contain;//cover 为正常宽展示，但是图片宽高过大会被拉伸，先用contain
+  transition: transform 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform;
 }
-.vidhub-new-bgc a {
+
+.ads-slide {
+  flex: 0 0 100%;
+  width: 100%;
+
+  a {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 970 / 120;
+    object-fit: cover;
+  }
+}
+
+.ads-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.38);
+  color: #fff;
+  font-size: 18px;
+  line-height: 26px;
+  text-align: center;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+  padding: 0;
+  z-index: 2;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.62);
+  }
+}
+
+.ads-prev {
+  left: 8px;
+}
+
+.ads-next {
+  right: 8px;
+}
+
+.ads-dots {
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  transform: translateX(-50%);
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  text-decoration: none;
-  color: inherit;
+  gap: 6px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.28);
+  z-index: 2;
+}
+
+.ads-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.48);
+  cursor: pointer;
+  transition: width 0.25s ease, background-color 0.25s ease;
+
+  &.active {
+    width: 18px;
+    background: #ffffff;
+  }
+}
+
+@media (max-width: 719px) {
+  .ads-nav {
+    display: none;
+  }
+
+  .ads-dots {
+    bottom: 4px;
+    padding: 2px 6px;
+  }
+
+  .ads-dot {
+    width: 5px;
+    height: 5px;
+
+    &.active {
+      width: 14px;
+    }
+  }
 }
 </style>
