@@ -407,20 +407,20 @@ star: true
 </thead>
 <tbody>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.1 (ARM64 / arm64-v8a，内置内核，推荐)</a></td>
-<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-arm64-v8a-release.apk" target="_blank">下载</a></td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.6 (ARM64 / arm64-v8a，内置内核，推荐)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.6-arm64-v8a-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.1 (ARMv7 / armeabi-v7a，内置内核)</a></td>
-<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-armeabi-v7a-release.apk" target="_blank">下载</a></td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.6 (ARMv7 / armeabi-v7a，内置内核)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.6-armeabi-v7a-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.1 (x86_64，内置内核)</a></td>
-<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-x86_64-release.apk" target="_blank">下载</a></td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.6 (x86_64，内置内核)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.6-x86_64-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.1 (纯客户端通用版 / storeClient)</a></td>
-<td><a href="https://gx.alistgo.com/downloads/AlistTV-v0.1.1-storeClient-universal-release.apk" target="_blank">下载</a></td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.6 (纯客户端通用版 / storeClient)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.6-storeClient-universal-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
 <td><a href="/zh/guide/install/apple-tv.html">Apple TV版（tvOS）</a></td>
