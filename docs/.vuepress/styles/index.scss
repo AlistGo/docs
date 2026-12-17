@@ -24,6 +24,10 @@ html[data-theme="dark"] .ads-card {
   z-index: 1;
 }
 
+.storage-login-guide {
+  --content-width: 800px;
+}
+
 .tv-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

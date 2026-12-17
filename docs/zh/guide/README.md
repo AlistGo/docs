@@ -49,6 +49,8 @@ category:
 - [x] [夸克网盘/TV](https://pan.quark.cn)
 - [x] [迅雷网盘 / X / 浏览器](../guide/drivers/thunder.md)
 - [x] [光鸭网盘](../guide/drivers/guangyapan.md)
+- [x] [小米云盘（MiCloud）](./drivers/micloud.md)
+- [x] [WPS（金山文档）](./drivers/wps.md)
 - [x] [蓝奏云](https://www.lanzou.com/)、[蓝奏云优享版](https://www.ilanzou.com)
 - [x] [小飞机网盘](https://www.feijipan.com/)
 - [x] [阿里云盘分享](https://www.alipan.com/)
