@@ -36,3 +36,6 @@ https://github.com/alist-org/alist-heroku-postgres
 
 ### **Sealos**
 [![](https://raw.githubusercontent.com/labring-actions/templates/main/Deploy-on-Sealos.svg)](https://cloud.sealos.io/?openapp=system-template%3FtemplateName%3Dalist)
+
+### **NodeRings**
+[https://noderings.com/deploy/alist](https://noderings.com/deploy/alist)
