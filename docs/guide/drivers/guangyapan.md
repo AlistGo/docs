@@ -13,7 +13,11 @@ star: true
 
 # GuangYaPan
 
-`GuangYaPan` uses a two-step SMS login flow. Save once to send the SMS code, then save again with the SMS code to finish login.
+`GuangYaPan` signs in with an SMS code on the storage page. There is no need to save once and then edit and save again.
+
+:::tip
+Requires an AList version with sign-in on the storage page ([AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)). Older versions still sign in with two saves.
+:::
 
 ## Add Method
 
@@ -25,53 +29,29 @@ star: true
 
 ![Select the GuangYaPan driver](/img/drivers/guangyapan/02-select-driver.png)
 
-3. Fill in `Phone number`, for example: `+86 13800000000`.
+3. Fill in `Phone number`, for example `+86 13800000000`. Then click **Sign in with SMS code** in the sign-in panel at the top of the form.
+4. AList sends an SMS code to that number. Enter the code in the panel and submit. If it does not arrive, click **Resend code**.
+5. If GuangYaPan asks for extra verification, the panel shows a link: open it, finish the verification there, then click **Continue** in the panel.
 
-4. If the page requires `captcha_token`, complete the captcha verification first, then fill in `Captcha`.
-
-5. Enable `Send code`, then click `Add` or `Save`. AList will send an SMS code to the phone number and automatically generate `Verify id`.
-
-![Fill the phone number and send the SMS code](/img/drivers/guangyapan/03-send-code.png)
-
-6. Return to the storage list. If the status shows `SMS sent successfully. Please fill verify_code and save to complete login.`, click `Edit` for this storage.
-
-![Edit the storage after the SMS code is sent](/img/drivers/guangyapan/04-edit-after-sms.png)
-
-7. Fill the received SMS code into `Verify code`, then save again. After the save succeeds, AList completes login and stores the access token automatically.
-
-![Fill the SMS verification code and save](/img/drivers/guangyapan/05-fill-verify-code.png)
+The storage is saved as soon as you are signed in. If the mount path is still empty, the panel asks you to fill it in and click `Add` before the countdown ends.
 
 :::warning
-`Verify id` is generated automatically after the SMS code is sent. Do not edit it manually.
-
-`Access token` and `Refresh token` are generated and saved automatically after login. If the token expires or account status changes, repeat the SMS login flow above.
+`Access token` and `Refresh token` are saved after signing in and renewed automatically. If they stop working, click `Edit` on the storage and sign in again with SMS in the panel.
 :::
 
 ## Config
 
 ### Phone number
 
-Phone number used for SMS login. For mainland China numbers, use the `+86` country code format.
-
-### Captcha
-
-Captcha or `captcha_token`. Fill it only when the page requires it.
-
-### Send code
-
-Set it to `true` and save to send the SMS code. It is reset to `false` automatically after the SMS code is sent.
-
-### Verify code
-
-SMS code received on the phone. After sending the SMS code, edit the storage, fill this field, and save again to finish login.
-
-### Verify id
-
-Generated automatically after sending the SMS code. Do not edit it manually.
+The phone number used for the SMS sign-in; fill it in before you start. For mainland China numbers, use the `+86` country code format.
 
 ### Access token / Refresh token
 
-Generated and saved automatically after login. Usually no manual input is needed.
+Generated and saved after signing in. Usually leave them alone.
+
+### Device ID
+
+Optional. Generated when empty and saved by the sign-in.
 
 ## The Default Download Method Used
 

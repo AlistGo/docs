@@ -65,53 +65,39 @@ password for login
 
 
 
-### **CaptchaToken / CreditKey / DeviceID**
+### **CaptchaToken / DeviceID**
 
-`CaptchaToken` usually does not need to be filled manually. If `need verify: {url}` appears when logging in or uploading, open the link in the error and complete the verification. The driver will save the new `CaptchaToken` automatically.
+`CaptchaToken` usually does not need to be filled manually; it is saved when you sign in.
 
 `DeviceID` can usually be left empty. The driver will generate and save one automatically. If login verification is triggered, keep the same `DeviceID` before retrying; changing it frequently may make the verification result unusable.
 
-`CreditKey` is only used when login verification is triggered. If the following prompt appears when adding the driver, login verification has been triggered:
+<br/>
 
-![xunlei-login-review-error-1](/img/drivers/xunlei/pr8342/login-review-error-1.png)
 
-![xunlei-login-review-error-2](/img/drivers/xunlei/pr8342/login-review-error-2.png)
 
-### **Login verification solution**
+### **Login verification**
 
-Use a computer if possible.
+Requires an AList version with sign-in on the storage page ([AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)). On older versions, follow [Manual verification](#manual-verification) below and fill `creditkey` into the driver's `CreditKey` field, then save.
 
-Copy the complete data in the box, from the first `{` to the last `}`, for example:
+1. Fill in `username` and `password` in the form, then click **Sign in with password** in the sign-in panel at the top of the form.
+2. If Xunlei wants to verify this sign-in, AList sends an SMS code to the phone number bound to the account, and the panel shows a message such as "Enter the code sent by SMS to 138****1111". Enter the 6-digit code in the panel and submit. If it does not arrive, click **Resend code** (at most once every 60 seconds).
+3. If a captcha is required next, the panel shows a verification link; follow the panel's instructions.
+4. The storage is saved as soon as you are signed in.
 
-```json
-{
-  "creditkey": "",
-  "reviewurl": "",
-  "deviceid": "",
-  "devicesign": ""
-}
-```
+Without verification, the sign-in finishes right after the username and password, and there is no SMS step.
 
-Open this site:
+#### **Manual verification**
 
-`https://i.xunlei.com/xlcaptcha/android.html`
+If sending the SMS automatically fails, or you click **Verify manually instead** in the panel, the panel shows instead:
 
-![xunlei-captcha-page-initial](/img/drivers/xunlei/pr8342/captcha-page-initial.png)
+- a link to the verification page `https://i.xunlei.com/xlcaptcha/android.html`;
+- a ready-to-copy `reviewCb({...})` command with the parameters filled in;
+- a `creditkey` input.
 
-The image above shows the initial page. This captcha is unrelated to the verification required by the mount.
+Use a computer if possible:
 
-Open the browser console (F12), enter `reviewCb(the copied data as the parameter)`, and press Enter. Example:
-
-```js
-reviewCb({
-  "creditkey": "",
-  "reviewurl": "",
-  "deviceid": "",
-  "devicesign": ""
-})
-```
-
-Then the page will change to SMS verification or smart detection:
+1. Open the verification page. The captcha shown when it first opens has nothing to do with mounting; ignore it.
+2. Press F12 to open the browser console, paste the `reviewCb({...})` command from the panel and press Enter. The page switches to SMS verification or smart detection:
 
 ![xunlei-reviewcb-console](/img/drivers/xunlei/pr8342/reviewcb-console.png)
 
@@ -119,11 +105,8 @@ Then the page will change to SMS verification or smart detection:
 
 ![xunlei-smart-review](/img/drivers/xunlei/pr8342/smart-review.png)
 
-Complete the SMS verification. The smart detection page does not need to be completed. It will not redirect back to AList, and clicking the confirm button may not show any prompt.
-
-Copy `creditkey` from the console, fill it into the driver's `CreditKey` field, then save the driver configuration.
-
-![xunlei-creditkey-field](/img/drivers/xunlei/pr8342/creditkey-field.png)
+3. Complete the SMS verification. The smart detection page does not need to be completed. It will not redirect back to AList, and clicking the confirm button may not show any prompt.
+4. Copy the `creditkey` printed in the console and paste it into the panel's input, then submit. Pasting the whole console line (for example `VERTIFY_SUCC_FUNC {code: 200, creditkey: '...'}`) also works; AList extracts the key. Submitting it empty retries with the current creditkey.
 
 <br/>
 
@@ -216,9 +199,9 @@ The User Agent used for downloading. Incorrect values may cause download failure
 
 `Dalvik/2.1.0 (Linux; U; Android 12; M2004J7AC Build/SP1A.210812.016)`
 
-### **CreditKey**
+### **Login verification notes**
 
-Only used when login verification is triggered. Use the same handling steps as [CaptchaToken / CreditKey / DeviceID](#captchatoken--creditkey--deviceid). After a successful login, the driver clears this field.
+ThunderExpert handles login verification in the sign-in panel on the storage page too, the same way as [Login verification](#login-verification).
 
 <br/>
 
@@ -276,6 +259,8 @@ flowchart TB
 ### **username、password**
 
 The mailbox and password used for login
+
+Then click **Sign in with password** in the sign-in panel at the top of the storage form; the storage is saved as soon as you are signed in. If a captcha is required, follow the panel (requires a version with [AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)).
 
 <br/>
 
@@ -341,6 +326,8 @@ flowchart TB
 ### **username、password**
 
 The mailbox and password used for login
+
+Then click **Sign in with password** in the sign-in panel at the top of the storage form; the storage is saved as soon as you are signed in. If a captcha is required, follow the panel (requires a version with [AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)).
 
 <br/>
 
@@ -458,6 +445,8 @@ flowchart TB
 
 Mobile phone number, email, username, and password used to log in
 
+Then click **Sign in with password** in the sign-in panel at the top of the storage form; the storage is saved as soon as you are signed in. If a captcha is required, follow the panel (requires a version with [AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)).
+
 - When filling in the mobile phone number, please bring the `+86` area code, for example `+86 13822334455`
 
 <br/>
@@ -543,6 +532,8 @@ flowchart TB
 ### **username、password**
 
 Mobile phone number, email, username, and password used to log in
+
+Then click **Sign in with password** in the sign-in panel at the top of the storage form; the storage is saved as soon as you are signed in. If a captcha is required, follow the panel (requires a version with [AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)).
 
 - When filling in the mobile phone number, please bring the `+86` area code, for example `+86 13822334455`
 
