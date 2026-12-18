@@ -68,53 +68,39 @@ star: true
 
 
 
-### **CaptchaToken / 信任密钥 / 设备ID**
+### **CaptchaToken / 设备ID**
 
-`CaptchaToken` 一般不需要手动填写。登录或上传时如果出现 `need verify: {url}`，请打开错误中的链接完成验证，驱动会自动保存新的 `CaptchaToken`。
+`CaptchaToken` 一般不需要手动填写，登录时会自动保存。
 
 `设备ID` 默认留空即可，驱动会自动生成并保存。触发登录验证后，不要频繁更换 `设备ID`，否则可能导致验证结果无法复用。
 
-`信任密钥（CreditKey）` 只在触发登录验证时使用。保存驱动时如果出现下图所示的情况，就是触发了登录验证：
+<br/>
 
-![xunlei-login-review-error-1](/img/drivers/xunlei/pr8342/login-review-error-1.png)
 
-![xunlei-login-review-error-2](/img/drivers/xunlei/pr8342/login-review-error-2.png)
 
-### **登录验证的解决办法**
+### **登录验证**
 
-尽量使用电脑操作。
+需要包含存储页登录的 AList 版本（[AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)）。旧版本请按下面[手动验证](#手动验证)的方法，把 `creditkey` 填回驱动的 `信任密钥（CreditKey）` 字段后保存。
 
-完整复制方框中的数据，从第一个 `{` 开始到最后一个 `}` 结束，例如：
+1. 在表单中填写 `用户名` 和 `密码`，在表单顶部的登录面板中点击 **密码登录**（Sign in with password）。
+2. 如果迅雷要求验证这次登录，AList 会自动向账号绑定的手机号发送短信验证码，面板显示「验证码已发送到 138****1111」这样的提示。把 6 位验证码填进面板并提交即可；没收到可以点击 **重新发送**（Resend code），60 秒内只能发送一次。
+3. 如果接着还要求图形验证码，面板会给出验证链接，按面板提示完成。
+4. 登录成功后存储会自动保存。
 
-```json
-{
-  "creditkey": "",
-  "reviewurl": "",
-  "deviceid": "",
-  "devicesign": ""
-}
-```
+没有触发验证时，填好用户名和密码后会直接登录成功，看不到短信这一步。
 
-打开下面的网站：
+#### **手动验证**
 
-`https://i.xunlei.com/xlcaptcha/android.html`
+自动发送短信失败，或者你在面板中点击了 **改为手动验证**（Verify manually instead）时，面板会改为显示：
 
-![xunlei-captcha-page-initial](/img/drivers/xunlei/pr8342/captcha-page-initial.png)
+- 验证页面 `https://i.xunlei.com/xlcaptcha/android.html` 的链接；
+- 一段已经填好参数的 `reviewCb({...})` 命令，可以直接复制；
+- 一个 `creditkey` 输入框。
 
-上图是刚打开的样子，注意这个验证码与挂载所需的验证无关。
+尽量使用电脑操作：
 
-打开浏览器控制台（F12），输入 `reviewCb(中间的参数为之前复制的数据)` 后回车，例如：
-
-```js
-reviewCb({
-  "creditkey": "",
-  "reviewurl": "",
-  "deviceid": "",
-  "devicesign": ""
-})
-```
-
-即可看到页面变成短信验证或智能检测：
+1. 打开验证页面。刚打开时页面上的验证码与挂载无关，不用理会。
+2. 按 F12 打开浏览器控制台，粘贴面板里的 `reviewCb({...})` 命令并回车，页面会变成短信验证或智能检测：
 
 ![xunlei-reviewcb-console](/img/drivers/xunlei/pr8342/reviewcb-console.png)
 
@@ -122,11 +108,8 @@ reviewCb({
 
 ![xunlei-smart-review](/img/drivers/xunlei/pr8342/smart-review.png)
 
-完成短信验证，智能检测页面无需完成。这里不会跳转回 AList，且点击确定按钮后可能没有任何提示。
-
-复制控制台中的 `creditkey`，并将其填回驱动配置的 `信任密钥（CreditKey）` 字段中，然后保存驱动配置。
-
-![xunlei-creditkey-field](/img/drivers/xunlei/pr8342/creditkey-field.png)
+3. 完成短信验证，智能检测页面无需完成。这里不会跳转回 AList，点击确定按钮后也可能没有任何提示。
+4. 复制控制台中打印的 `creditkey`，粘贴到面板的输入框中提交。直接粘贴控制台里的整行（例如 `VERTIFY_SUCC_FUNC {code: 200, creditkey: '...'}`）也可以，AList 会自动提取。留空提交则用当前的 creditkey 重试。
 
 <br/>
 
@@ -219,9 +202,9 @@ API 请求使用的 UserAgent，设置错误可能无法访问或限速。默认
 
 `Dalvik/2.1.0 (Linux; U; Android 12; M2004J7AC Build/SP1A.210812.016)`
 
-### **信任密钥**
+### **登录验证说明**
 
-仅在触发登录验证时使用，处理方法同上方 [CaptchaToken / 信任密钥 / 设备ID](#captchatoken--信任密钥--设备id)。登录成功后驱动会清空该字段。
+迅雷专家版同样在存储页的登录面板中处理登录验证，方法同上方[登录验证](#登录验证)。
 
 <br/>
 
@@ -291,6 +274,8 @@ flowchart TB
 ### **用户名、密码**
 
 即用于登陆的邮箱和密码
+
+填好后在存储页表单顶部的登录面板中点击 **密码登录**（Sign in with password），登录成功后存储会自动保存。遇到图形验证码时，按面板提示完成（需要包含 [AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715) 的版本）。
 
 <br/>
 
@@ -362,6 +347,8 @@ flowchart TB
 ### **用户名、密码**
 
 即用于登陆的邮箱和密码
+
+填好后在存储页表单顶部的登录面板中点击 **密码登录**（Sign in with password），登录成功后存储会自动保存。遇到图形验证码时，按面板提示完成（需要包含 [AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715) 的版本）。
 
 <br/>
 
@@ -479,6 +466,8 @@ flowchart TB
 
 即用于登陆的手机号,邮箱,用户名，以及密码
 
+填好后在存储页表单顶部的登录面板中点击 **密码登录**（Sign in with password），登录成功后存储会自动保存。遇到图形验证码时，按面板提示完成（需要包含 [AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715) 的版本）。
+
 - 填写手机号要携带 `+86` 区号，例如 `+86 13822334455`
 
 <br/>
@@ -565,6 +554,8 @@ flowchart TB
 ### **用户名、密码**
 
 即用于登陆的手机号,邮箱,用户名，以及密码
+
+填好后在存储页表单顶部的登录面板中点击 **密码登录**（Sign in with password），登录成功后存储会自动保存。遇到图形验证码时，按面板提示完成（需要包含 [AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715) 的版本）。
 
 - 填写手机号要携带 `+86` 区号，例如 `+86 13822334455`
 
