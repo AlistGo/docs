@@ -415,20 +415,20 @@ star: true
 </thead>
 <tbody>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.8 (ARM64 / arm64-v8a, Embedded Core, Recommended)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.8-arm64-v8a-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.9 (ARM64 / arm64-v8a, Embedded Core, Recommended)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.9-arm64-v8a-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.8 (ARMv7 / armeabi-v7a, Embedded Core)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.8-armeabi-v7a-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.9 (ARMv7 / armeabi-v7a, Embedded Core)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.9-armeabi-v7a-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.8 (x86_64, Embedded Core)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.8-x86_64-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.9 (x86_64, Embedded Core)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.9-x86_64-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.8 (Universal Client-Only / storeClient)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.8-storeClient-universal-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.9 (Universal Client-Only / storeClient)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.9-storeClient-universal-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
 <td><a href="/guide/install/apple-tv.html">Apple TV (tvOS)</a></td>
