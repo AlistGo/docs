@@ -25,10 +25,10 @@ star: true
 
 | 版本 / 文件名 | 适用架构 | 版本说明 | 大小 | 下载地址 |
 | --- | --- | --- | --- | --- |
-| `AlistTV-v0.1.10-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **推荐**：内置官方 Alist v3 内核，适用于绝大多数新款 64 位智能电视与电视盒子 | 55.4 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-arm64-v8a-release.apk) |
-| `AlistTV-v0.1.10-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | 内置官方 Alist v3 内核，适用于老款 32 位安卓智能电视与电视盒子 | 54.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-armeabi-v7a-release.apk) |
-| `AlistTV-v0.1.10-x86_64-release.apk` | x86_64 | 内置官方 Alist v3 内核，适用于 x86 架构电视盒子、安卓模拟机或 x86 设备 | 58.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-x86_64-release.apk) |
-| `AlistTV-v0.1.10-storeClient-universal-release.apk` | 全架构通用 (`universal`) | **纯客户端版**：不含内置 Alist 内核，仅外接已有 Alist 服务器，适合 NAS / 软路由用户 | 63.2 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-storeClient-universal-release.apk) |
+| `AlistTV-v0.1.10-r2-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **推荐**：内置官方 Alist v3 内核，适用于绝大多数新款 64 位智能电视与电视盒子 | 55.4 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-arm64-v8a-release.apk) |
+| `AlistTV-v0.1.10-r2-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | 内置官方 Alist v3 内核，适用于老款 32 位安卓智能电视与电视盒子 | 54.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-armeabi-v7a-release.apk) |
+| `AlistTV-v0.1.10-r2-x86_64-release.apk` | x86_64 | 内置官方 Alist v3 内核，适用于 x86 架构电视盒子、安卓模拟机或 x86 设备 | 58.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-x86_64-release.apk) |
+| `AlistTV-v0.1.10-r2-storeClient-universal-release.apk` | 全架构通用 (`universal`) | **纯客户端版**：不含内置 Alist 内核，仅外接已有 Alist 服务器，适合 NAS / 软路由用户 | 63.2 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-storeClient-universal-release.apk) |
 
 ::: info 版本选择建议
 - **大多数用户优先下载 `arm64-v8a` 版**；如果安装时提示不兼容，改用 `armeabi-v7a` 版即可。

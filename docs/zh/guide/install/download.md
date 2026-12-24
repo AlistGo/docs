@@ -408,19 +408,19 @@ star: true
 <tbody>
 <tr>
 <td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.10 (ARM64 / arm64-v8a，内置内核，推荐)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-arm64-v8a-release.apk" target="_blank">下载</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-arm64-v8a-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
 <td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.10 (ARMv7 / armeabi-v7a，内置内核)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-armeabi-v7a-release.apk" target="_blank">下载</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-armeabi-v7a-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
 <td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.10 (x86_64，内置内核)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-x86_64-release.apk" target="_blank">下载</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-x86_64-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
 <td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.10 (纯客户端通用版 / storeClient)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-storeClient-universal-release.apk" target="_blank">下载</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-storeClient-universal-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
 <td><a href="/zh/guide/install/apple-tv.html">Apple TV版（tvOS）</a></td>
