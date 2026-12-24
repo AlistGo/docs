@@ -13,7 +13,7 @@ sticky: true
 star: true
 ---
 
-# Android TV <Badge text="v0.1.10" type="tip" vertical="middle" />
+# Android TV <Badge text="v0.1.11" type="tip" vertical="middle" />
 
 **Alist-TV (Android TV)** is the official open-source living-room cinema poster wall and media center for the Alist ecosystem, built for Android TV, Google TV, TV boxes, and smart projectors.
 
@@ -21,14 +21,14 @@ No separate NAS or server is required out of the box—it bundles a **built-in o
 
 ## Download
 
-Latest version: **`v0.1.10`**. Choose the APK that matches your TV/box CPU architecture and usage mode:
+Latest version: **`v0.1.11`**. Choose the APK that matches your TV/box CPU architecture and usage mode:
 
 | Filename | Architecture | Description | Size | Download |
 | --- | --- | --- | --- | --- |
-| `AlistTV-v0.1.10-r2-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **Recommended**: Includes built-in Alist v3 core; for most modern 64-bit Android TVs & TV boxes | 55.4 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-arm64-v8a-release.apk) |
-| `AlistTV-v0.1.10-r2-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | Includes built-in Alist v3 core; for older 32-bit Android TVs & TV boxes | 54.5 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-armeabi-v7a-release.apk) |
-| `AlistTV-v0.1.10-r2-x86_64-release.apk` | x86_64 | Includes built-in Alist v3 core; for x86 TV boxes, emulators, or x86_64 devices | 58.5 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-x86_64-release.apk) |
-| `AlistTV-v0.1.10-r2-storeClient-universal-release.apk` | Universal | **Client-only edition**: Without built-in Alist core; connects to existing external Alist servers (ideal for NAS users) | 63.2 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-r2-storeClient-universal-release.apk) |
+| `AlistTV-v0.1.11-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **Recommended**: Includes built-in Alist v3 core; for most modern 64-bit Android TVs & TV boxes | 55.4 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-v0.1.11-arm64-v8a-release.apk) |
+| `AlistTV-v0.1.11-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | Includes built-in Alist v3 core; for older 32-bit Android TVs & TV boxes | 54.6 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-v0.1.11-armeabi-v7a-release.apk) |
+| `AlistTV-v0.1.11-x86_64-release.apk` | x86_64 | Includes built-in Alist v3 core; for x86 TV boxes, emulators, or x86_64 devices | 58.5 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-v0.1.11-x86_64-release.apk) |
+| `AlistTV-v0.1.11-storeClient-universal-release.apk` | Universal | **Client-only edition**: Without built-in Alist core; connects to existing external Alist servers (ideal for NAS users) | 63.2 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-v0.1.11-storeClient-universal-release.apk) |
 
 ::: info Which APK should I choose?
 - **Most users should pick `arm64-v8a`**; if your device reports an incompatible package, use `armeabi-v7a` instead.
