@@ -13,7 +13,7 @@ sticky: true
 star: true
 ---
 
-# 安卓TV版 <Badge text="v0.1.9" type="tip" vertical="middle" />
+# 安卓TV版 <Badge text="v0.1.10" type="tip" vertical="middle" />
 
 **Alist-TV（Android TV 版）** 是 Alist 官方生态面向客厅大屏打造的开源海报墙影视中心，适用于智能电视、电视盒子与智能投影仪等 Android TV / Google TV 设备。
 
@@ -21,14 +21,14 @@ star: true
 
 ## 下载
 
-当前最新版本：**`v0.1.9`**。请根据你的电视 / 盒子芯片架构与使用模式选择对应安装包：
+当前最新版本：**`v0.1.10`**。请根据你的电视 / 盒子芯片架构与使用模式选择对应安装包：
 
 | 版本 / 文件名 | 适用架构 | 版本说明 | 大小 | 下载地址 |
 | --- | --- | --- | --- | --- |
-| `AlistTV-v0.1.9-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **推荐**：内置官方 Alist v3 内核，适用于绝大多数新款 64 位智能电视与电视盒子 | 55.3 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.9-arm64-v8a-release.apk) |
-| `AlistTV-v0.1.9-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | 内置官方 Alist v3 内核，适用于老款 32 位安卓智能电视与电视盒子 | 54.4 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.9-armeabi-v7a-release.apk) |
-| `AlistTV-v0.1.9-x86_64-release.apk` | x86_64 | 内置官方 Alist v3 内核，适用于 x86 架构电视盒子、安卓模拟机或 x86 设备 | 58.4 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.9-x86_64-release.apk) |
-| `AlistTV-v0.1.9-storeClient-universal-release.apk` | 全架构通用 (`universal`) | **纯客户端版**：不含内置 Alist 内核，仅外接已有 Alist 服务器，适合 NAS / 软路由用户 | 63.0 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.9-storeClient-universal-release.apk) |
+| `AlistTV-v0.1.10-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **推荐**：内置官方 Alist v3 内核，适用于绝大多数新款 64 位智能电视与电视盒子 | 55.4 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-arm64-v8a-release.apk) |
+| `AlistTV-v0.1.10-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | 内置官方 Alist v3 内核，适用于老款 32 位安卓智能电视与电视盒子 | 54.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-armeabi-v7a-release.apk) |
+| `AlistTV-v0.1.10-x86_64-release.apk` | x86_64 | 内置官方 Alist v3 内核，适用于 x86 架构电视盒子、安卓模拟机或 x86 设备 | 58.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-x86_64-release.apk) |
+| `AlistTV-v0.1.10-storeClient-universal-release.apk` | 全架构通用 (`universal`) | **纯客户端版**：不含内置 Alist 内核，仅外接已有 Alist 服务器，适合 NAS / 软路由用户 | 63.2 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.10-storeClient-universal-release.apk) |
 
 ::: info 版本选择建议
 - **大多数用户优先下载 `arm64-v8a` 版**；如果安装时提示不兼容，改用 `armeabi-v7a` 版即可。
