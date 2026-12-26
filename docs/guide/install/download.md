@@ -415,20 +415,20 @@ star: true
 </thead>
 <tbody>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.11 (ARM64 / arm64-v8a, Embedded Core, Recommended)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.11-arm64-v8a-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.12 (ARM64 / arm64-v8a, Embedded Core, Recommended)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.12-arm64-v8a-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.11 (ARMv7 / armeabi-v7a, Embedded Core)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.11-armeabi-v7a-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.12 (ARMv7 / armeabi-v7a, Embedded Core)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.12-armeabi-v7a-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.11 (x86_64, Embedded Core)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.11-x86_64-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.12 (x86_64, Embedded Core)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.12-x86_64-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.11 (Universal Client-Only / storeClient)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.11-storeClient-universal-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.12 (Universal Client-Only / storeClient)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.12-storeClient-universal-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
 <td><a href="/guide/install/apple-tv.html">Apple TV (tvOS)</a></td>
