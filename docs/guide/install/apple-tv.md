@@ -99,5 +99,5 @@ All screenshots below are captured natively on Apple TV (`tvOS`). Click any imag
 - Full Siri Remote navigation and automatic iCloud configuration backup & recovery
 
 ::: tip See Also
-Using an Android smart TV or TV box? Check out [Android TV](android-tv.md). On macOS or Windows? Check out [Desktop (Mac / Win)](pc-tv.md).
+Using an Android smart TV or TV box? Check out [Android TV](android-tv.md). On macOS or Windows? Check out [TV Desktop (Mac / Win)](pc-tv.md).
 :::

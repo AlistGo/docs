@@ -104,5 +104,5 @@ star: true
 - 支持 `ARM64`、`ARMv7` 与 `x86_64` 处理器架构，原生适配遥控器方向键操作
 
 ::: tip 另请参阅
-如果你使用的是 Apple TV，可查看 [Apple TV版](apple-tv.md)；如果在电脑上使用，可查看 [桌面版 (Mac / Win)](pc-tv.md)。
+如果你使用的是 Apple TV，可查看 [Apple TV版](apple-tv.md)；如果在电脑上使用，可查看 [TV桌面版 (Mac / Win)](pc-tv.md)。
 :::

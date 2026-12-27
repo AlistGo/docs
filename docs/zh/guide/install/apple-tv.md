@@ -99,5 +99,5 @@ Apple TV（tvOS）版本正在完善与测试中，正式发布后将在此处�
 - 完整支持 Siri Remote 遥控器操作与 iCloud 配置自动热备恢复
 
 ::: tip 另请参阅
-如果你使用的是安卓智能电视或电视盒子，可查看 [安卓TV版](android-tv.md)；如果在电脑上使用，可查看 [桌面版 (Mac / Win)](pc-tv.md)。
+如果你使用的是安卓智能电视或电视盒子，可查看 [安卓TV版](android-tv.md)；如果在电脑上使用，可查看 [TV桌面版 (Mac / Win)](pc-tv.md)。
 :::

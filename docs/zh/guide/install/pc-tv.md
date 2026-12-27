@@ -1,5 +1,5 @@
 ---
-title: 桌面版 (Mac / Win)
+title: TV桌面版 (Mac / Win)
 icon: fa-solid fa-desktop
 order: 6.4
 category:
@@ -14,7 +14,7 @@ sticky: true
 star: true
 ---
 
-# 桌面版 (Mac / Win) <Badge text="v1.0.1" type="tip" vertical="middle" />
+# TV桌面版 (Mac / Win) <Badge text="v1.0.1" type="tip" vertical="middle" />
 
 **Alist-TV 桌面版（macOS / Windows）** 是 Alist 官方生态面向个人电脑打造的私人影院与无损音乐播放器，基于 Tauri v2 + React 与**内置官方 Alist v3.70.0 Go 内核**构建。
 

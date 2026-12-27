@@ -1,5 +1,5 @@
 ---
-title: Desktop (Mac / Win)
+title: TV Desktop (Mac / Win)
 icon: fa-solid fa-desktop
 order: 6.4
 category:
@@ -14,7 +14,7 @@ sticky: true
 star: true
 ---
 
-# Desktop (Mac / Win) <Badge text="v1.0.1" type="tip" vertical="middle" />
+# TV Desktop (Mac / Win) <Badge text="v1.0.1" type="tip" vertical="middle" />
 
 **Alist-TV Desktop (macOS / Windows)** is the official desktop cinema wall and lossless music player in the Alist ecosystem, built with Tauri v2, React, and an **embedded official Alist v3.70.0 Go core**.
 

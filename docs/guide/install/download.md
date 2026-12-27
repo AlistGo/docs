@@ -431,15 +431,15 @@ star: true
 <td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.15-storeClient-universal-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/pc-tv.html">Desktop v1.0.1 (macOS Apple Silicon / DMG, Recommended)</a></td>
+<td><a href="/guide/install/pc-tv.html">TV Desktop v1.0.1 (macOS Apple Silicon / DMG, Recommended)</a></td>
 <td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-macOS-arm64.dmg" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/pc-tv.html">Desktop v1.0.1 (Windows x64 Installer / EXE, Recommended)</a></td>
+<td><a href="/guide/install/pc-tv.html">TV Desktop v1.0.1 (Windows x64 Installer / EXE, Recommended)</a></td>
 <td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-setup.exe" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/pc-tv.html">Desktop v1.0.1 (Windows x64 Portable / ZIP)</a></td>
+<td><a href="/guide/install/pc-tv.html">TV Desktop v1.0.1 (Windows x64 Portable / ZIP)</a></td>
 <td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-portable.zip" target="_blank">Download</a></td>
 </tr>
 <tr>
