@@ -423,6 +423,18 @@ star: true
 <td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.13-storeClient-universal-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
+<td><a href="/zh/guide/install/pc-tv.html">桌面版 v1.0.1 (macOS Apple Silicon / DMG，推荐)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-macOS-arm64.dmg" target="_blank">下载</a></td>
+</tr>
+<tr>
+<td><a href="/zh/guide/install/pc-tv.html">桌面版 v1.0.1 (Windows x64 安装版 / EXE，推荐)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-setup.exe" target="_blank">下载</a></td>
+</tr>
+<tr>
+<td><a href="/zh/guide/install/pc-tv.html">桌面版 v1.0.1 (Windows x64 便携版 / ZIP)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-portable.zip" target="_blank">下载</a></td>
+</tr>
+<tr>
 <td><a href="/zh/guide/install/apple-tv.html">Apple TV版（tvOS）</a></td>
 <td>敬请期待</td>
 </tr>

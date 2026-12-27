@@ -104,5 +104,5 @@ Click any screenshot to view it full-screen.
 - Supports `ARM64`, `ARMv7`, and `x86_64` architectures with native D-pad remote control navigation
 
 ::: tip See Also
-Looking for the tvOS edition? Check out [Apple TV](apple-tv.md).
+Looking for the tvOS edition? Check out [Apple TV](apple-tv.md). On macOS or Windows? Check out [Desktop (Mac / Win)](pc-tv.md).
 :::
