@@ -407,32 +407,32 @@ star: true
 </thead>
 <tbody>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.16 (ARM64 / arm64-v8a，内置内核，推荐)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-arm64-v8a-release.apk" target="_blank">下载</a></td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.17 (ARM64 / arm64-v8a，内置内核，推荐)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.17-arm64-v8a-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.16 (ARMv7 / armeabi-v7a，内置内核)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-armeabi-v7a-release.apk" target="_blank">下载</a></td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.17 (ARMv7 / armeabi-v7a，内置内核)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.17-armeabi-v7a-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.16 (x86_64，内置内核)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-x86_64-release.apk" target="_blank">下载</a></td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.17 (x86_64，内置内核)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.17-x86_64-release.apk" target="_blank">下载</a></td>
 </tr>
 <tr>
-<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.16 (纯客户端通用版 / storeClient)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-storeClient-universal-release.apk" target="_blank">下载</a></td>
+<td><a href="/zh/guide/install/android-tv.html">安卓TV版 v0.1.17 (纯客户端通用版 / storeClient)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.17-storeClient-universal-release.apk" target="_blank">下载</a></td>
+</tr>
+<tr>
+<td><a href="/zh/guide/install/pc-tv.html">TV桌面版 v1.0.3 (Windows x64 安装版 / EXE，内置 mpv，推荐)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-setup.exe" target="_blank">下载</a></td>
+</tr>
+<tr>
+<td><a href="/zh/guide/install/pc-tv.html">TV桌面版 v1.0.3 (Windows x64 便携版 / ZIP，内置 mpv)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-portable.zip" target="_blank">下载</a></td>
 </tr>
 <tr>
 <td><a href="/zh/guide/install/pc-tv.html">TV桌面版 v1.0.1 (macOS Apple Silicon / DMG，推荐)</a></td>
 <td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-macOS-arm64.dmg" target="_blank">下载</a></td>
-</tr>
-<tr>
-<td><a href="/zh/guide/install/pc-tv.html">TV桌面版 v1.0.1 (Windows x64 安装版 / EXE，推荐)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-setup.exe" target="_blank">下载</a></td>
-</tr>
-<tr>
-<td><a href="/zh/guide/install/pc-tv.html">TV桌面版 v1.0.1 (Windows x64 便携版 / ZIP)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-portable.zip" target="_blank">下载</a></td>
 </tr>
 <tr>
 <td><a href="/zh/guide/install/apple-tv.html">Apple TV版（tvOS）</a></td>

@@ -14,7 +14,7 @@ sticky: true
 star: true
 ---
 
-# TV桌面版 (Mac / Win) <Badge text="v1.0.1" type="tip" vertical="middle" />
+# TV桌面版 (Mac / Win) <Badge text="v1.0.3" type="tip" vertical="middle" />
 
 **Alist-TV 桌面版（macOS / Windows）** 是 Alist 官方生态面向个人电脑打造的私人影院与无损音乐播放器，基于 Tauri v2 + React 与**内置官方 Alist v3.70.0 Go 内核**构建。
 
@@ -22,21 +22,21 @@ star: true
 
 ## 下载
 
-当前最新版本：**`v1.0.1`**。请根据操作系统选择对应安装包：
+当前最新版本：Windows **`v1.0.3`**（直接内置原生 `mpv` 4K/HDR/杜比硬解引擎，支持 Ed25519 在线自动更新）/ macOS **`v1.0.1`**。请根据操作系统选择对应安装包：
 
 | 文件名 | 适用系统 / 架构 | 版本说明 | 大小 | 下载地址 |
 | --- | --- | --- | --- | --- |
+| `AlistTV-PC-v1.0.3-Windows-x64-setup.exe` | Windows 10 / 11 (`x64`) | **推荐 Windows**：标准安装向导，内置原生 `mpv` 硬解引擎与 Alist v3.70.0 内核，支持在线自动更新 | 60.1 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-setup.exe) |
+| `AlistTV-PC-v1.0.3-Windows-x64-portable.zip` | Windows 10 / 11 (`x64`) | 绿色便携版：免安装解压即用，内置原生 `mpv` 硬解引擎与 Alist v3.70.0 Go 内核 | 80.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-portable.zip) |
 | `AlistTV-PC-v1.0.1-macOS-arm64.dmg` | macOS (Apple Silicon `arm64`) | **推荐 Mac**：适用于 M1 / M2 / M3 / M4 芯片 Mac，内置 Alist v3.70.0 内核 | 32.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-macOS-arm64.dmg) |
-| `AlistTV-PC-v1.0.1-Windows-x64-setup.exe` | Windows 10 / 11 (`x64`) | **推荐 Windows**：标准安装向导，自动创建桌面与开始菜单快捷方式 | 24.8 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-setup.exe) |
-| `AlistTV-PC-v1.0.1-Windows-x64-portable.zip` | Windows 10 / 11 (`x64`) | 绿色便携版：免安装解压即用，内含主程序与 Alist v3.70.0 Go 内核 | 32.9 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-portable.zip) |
 
 ::: info 安装提示
+- **Windows**：安装版与便携版均已直接内置原生 `mpv` 硬解引擎（含 Direct3D 着色器依赖），开箱即播 4K/HEVC/MKV/HDR 与杜比音频，无需手动安装。若 Microsoft Defender SmartScreen 提示未识别应用，点击「更多信息 → 仍要运行」即可。
 - **macOS**：首次打开如提示「无法验证开发者 / 已损坏」，请在「系统设置 → 隐私与安全性」中点击「仍要打开」，或在终端执行 `xattr -cr /Applications/Alist-TV.app`。
-- **Windows**：若 Microsoft Defender SmartScreen 提示未识别应用，点击「更多信息 → 仍要运行」即可。
 - **SHA-256 校验值**：
+  - `AlistTV-PC-v1.0.3-Windows-x64-setup.exe`：`467b744df3a07ccc2a7c9be83c686273de70f9caa807722a065b88f73edddf40`
+  - `AlistTV-PC-v1.0.3-Windows-x64-portable.zip`：`e416a7093e8304f172b8223e843213420439e6cbc7860939219a9f3be82ebac6`
   - `AlistTV-PC-v1.0.1-macOS-arm64.dmg`：`9a5611946053cf92e60e4c656666dbd68bffc5bf8cd8af3c7c6ce36560967cf7`
-  - `AlistTV-PC-v1.0.1-Windows-x64-setup.exe`：`dd68a1ae44741fb43bf0c05c4212b2428e08142528dff437825318804d7cd062`
-  - `AlistTV-PC-v1.0.1-Windows-x64-portable.zip`：`8b6afa9bdb7499fe4c87f18a50bb8c88a327c02f16fd2851d6c7b4bada4320c7`
 :::
 
 ## 核心特性

@@ -415,32 +415,32 @@ star: true
 </thead>
 <tbody>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.16 (ARM64 / arm64-v8a, Embedded Core, Recommended)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-arm64-v8a-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.17 (ARM64 / arm64-v8a, Embedded Core, Recommended)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.17-arm64-v8a-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.16 (ARMv7 / armeabi-v7a, Embedded Core)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-armeabi-v7a-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.17 (ARMv7 / armeabi-v7a, Embedded Core)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.17-armeabi-v7a-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.16 (x86_64, Embedded Core)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-x86_64-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.17 (x86_64, Embedded Core)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.17-x86_64-release.apk" target="_blank">Download</a></td>
 </tr>
 <tr>
-<td><a href="/guide/install/android-tv.html">Android TV v0.1.16 (Universal Client-Only / storeClient)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-storeClient-universal-release.apk" target="_blank">Download</a></td>
+<td><a href="/guide/install/android-tv.html">Android TV v0.1.17 (Universal Client-Only / storeClient)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-v0.1.17-storeClient-universal-release.apk" target="_blank">Download</a></td>
+</tr>
+<tr>
+<td><a href="/guide/install/pc-tv.html">TV Desktop v1.0.3 (Windows x64 Installer / EXE, Bundled mpv, Recommended)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-setup.exe" target="_blank">Download</a></td>
+</tr>
+<tr>
+<td><a href="/guide/install/pc-tv.html">TV Desktop v1.0.3 (Windows x64 Portable / ZIP, Bundled mpv)</a></td>
+<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-portable.zip" target="_blank">Download</a></td>
 </tr>
 <tr>
 <td><a href="/guide/install/pc-tv.html">TV Desktop v1.0.1 (macOS Apple Silicon / DMG, Recommended)</a></td>
 <td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-macOS-arm64.dmg" target="_blank">Download</a></td>
-</tr>
-<tr>
-<td><a href="/guide/install/pc-tv.html">TV Desktop v1.0.1 (Windows x64 Installer / EXE, Recommended)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-setup.exe" target="_blank">Download</a></td>
-</tr>
-<tr>
-<td><a href="/guide/install/pc-tv.html">TV Desktop v1.0.1 (Windows x64 Portable / ZIP)</a></td>
-<td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-Windows-x64-portable.zip" target="_blank">Download</a></td>
 </tr>
 <tr>
 <td><a href="/guide/install/apple-tv.html">Apple TV (tvOS)</a></td>
