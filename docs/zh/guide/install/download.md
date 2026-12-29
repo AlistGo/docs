@@ -435,8 +435,8 @@ star: true
 <td><a href="https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-macOS-arm64.dmg" target="_blank">下载</a></td>
 </tr>
 <tr>
-<td><a href="/zh/guide/install/apple-tv.html">Apple TV版（tvOS）</a></td>
-<td>敬请期待</td>
+<td><a href="/zh/guide/install/apple-tv.html">Apple TV版 v1.1.3（tvOS App Store）</a></td>
+<td><a href="https://apps.apple.com/app/id6844621763" target="_blank">App Store</a></td>
 </tr>
 </tbody>
 </table>

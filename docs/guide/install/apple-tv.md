@@ -14,7 +14,7 @@ sticky: true
 star: true
 ---
 
-# Apple TV <Badge text="Coming Soon" type="warning" vertical="middle" />
+# Apple TV <Badge text="v1.1.3" type="tip" vertical="middle" />
 
 **Alist-TV (Apple TV)** is the official native `tvOS` living-room cinema poster wall and media center for the Alist ecosystem, crafted with SwiftUI and the tvOS Focus Engine.
 
@@ -22,13 +22,18 @@ It supports both a **built-in official Alist v3 core** (zero external dependenci
 
 ## Download
 
-::: info Release Status
-The Apple TV (`tvOS`) edition is currently under final polish and testing. App Store / TestFlight distribution links will be published here once released.
-:::
+Latest App Store version: **`v1.1.3`** (`tvOS 16.0+`, `159.3 MB`). Available directly on the Apple TV App Store:
 
-| Edition / Platform | Supported Devices | Download |
-| --- | --- | --- |
-| Apple TV (`tvOS`) | Apple TV HD / Apple TV 4K | **Coming Soon** |
+| Edition / Platform | Supported Devices | Size | Download |
+| --- | --- | --- | --- |
+| **AlistTV** (`v1.1.3` · `tvOS`) | Apple TV HD / Apple TV 4K (`tvOS 16.0+`) | 159.3 MB | [App Store](https://apps.apple.com/app/id6844621763) |
+
+::: info App Store Notes
+- **Search directly on Apple TV**: Open the **App Store** on your Apple TV and search for **`AlistTV`**, or open the [App Store link](https://apps.apple.com/app/id6844621763) on your iPhone / Mac.
+- **Pricing & Official Scraper**: AlistTV for Apple TV is a one-time paid App Store download (`$3.99` USD; regional pricing may vary). The official cloud metadata & artwork scraping service is included at **no extra charge**.
+- **Supported Languages**: System default, Simplified Chinese, Traditional Chinese, English, Japanese, and Korean.
+- **Region Availability**: Requires a non-Mainland China Apple ID (e.g., US / HK / JP / TW), as the tvOS App Store is not available in Mainland China.
+:::
 
 ## Key Features
 

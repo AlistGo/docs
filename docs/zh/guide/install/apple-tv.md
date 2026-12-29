@@ -14,7 +14,7 @@ sticky: true
 star: true
 ---
 
-# Apple TV版 <Badge text="敬请期待" type="warning" vertical="middle" />
+# Apple TV版 <Badge text="v1.1.3" type="tip" vertical="middle" />
 
 **Alist-TV（Apple TV 版）** 是 Alist 官方生态专为 `tvOS` 打造的原生客厅影院级海报墙影视中心，采用 SwiftUI 与 tvOS Focus Engine 原生开发。
 
@@ -22,13 +22,18 @@ star: true
 
 ## 下载
 
-::: info 发布状态
-Apple TV（tvOS）版本正在完善与测试中，正式发布后将在此处提供 App Store / TestFlight 等官方获取方式。
-:::
+当前 App Store 最新版本：**`v1.1.3`**（`tvOS 16.0+`，`159.3 MB`），已正式上架 Apple TV App Store：
 
-| 版本 / 平台 | 适用设备 | 下载地址 |
-| --- | --- | --- |
-| Apple TV（tvOS） | Apple TV HD / Apple TV 4K | **敬请期待** |
+| 版本 / 平台 | 适用设备 | 大小 | 下载地址 |
+| --- | --- | --- | --- |
+| **AlistTV**（`v1.1.3` · `tvOS`） | Apple TV HD / Apple TV 4K（`tvOS 16.0+`） | 159.3 MB | [App Store](https://apps.apple.com/app/id6844621763) |
+
+::: info 下载与费用说明
+- **直接搜索安装**：在 Apple TV 上打开 **App Store** 搜索 **`AlistTV`** 即可下载，或在 iPhone / Mac 浏览器中打开 [App Store 商品页](https://apps.apple.com/app/id6844621763)。
+- **买断制与官方刮削**：Apple TV 版为 App Store 一次性付费下载（美区 `$3.99`，各区价格略有差异），**官方云端刮削加速服务不另收费**。
+- **多语言支持**：支持跟随系统、简体中文、繁體中文、English、日本語、한국어。
+- **区服提示**：由于中国大陆区暂未开放 tvOS App Store，请在 Apple TV 登录美区 / 港区 / 日区 / 台区等非中国大陆区 Apple ID 下载。
+:::
 
 ## 核心特性
 
