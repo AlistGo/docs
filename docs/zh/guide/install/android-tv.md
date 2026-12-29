@@ -13,7 +13,7 @@ sticky: true
 star: true
 ---
 
-# 安卓TV版 <Badge text="v0.1.15" type="tip" vertical="middle" />
+# 安卓TV版 <Badge text="v0.1.16" type="tip" vertical="middle" />
 
 **Alist-TV（Android TV 版）** 是 Alist 官方生态面向客厅大屏打造的开源海报墙影视中心，适用于智能电视、电视盒子与智能投影仪等 Android TV / Google TV 设备。
 
@@ -21,14 +21,14 @@ star: true
 
 ## 下载
 
-当前最新版本：**`v0.1.15`**。请根据你的电视 / 盒子芯片架构与使用模式选择对应安装包：
+当前最新版本：**`v0.1.16`**。请根据你的电视 / 盒子芯片架构与使用模式选择对应安装包：
 
 | 版本 / 文件名 | 适用架构 | 版本说明 | 大小 | 下载地址 |
 | --- | --- | --- | --- | --- |
-| `AlistTV-v0.1.15-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **推荐**：内置官方 Alist v3 内核，适用于绝大多数新款 64 位智能电视与电视盒子 | 55.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.15-arm64-v8a-release.apk) |
-| `AlistTV-v0.1.15-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | 内置官方 Alist v3 内核，适用于老款 32 位安卓智能电视与电视盒子 | 54.7 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.15-armeabi-v7a-release.apk) |
-| `AlistTV-v0.1.15-x86_64-release.apk` | x86_64 | 内置官方 Alist v3 内核，适用于 x86 架构电视盒子、安卓模拟机或 x86 设备 | 58.6 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.15-x86_64-release.apk) |
-| `AlistTV-v0.1.15-storeClient-universal-release.apk` | 全架构通用 (`universal`) | **纯客户端版**：不含内置 Alist 内核，仅外接已有 Alist 服务器，适合 NAS / 软路由用户 | 63.2 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.15-storeClient-universal-release.apk) |
+| `AlistTV-v0.1.16-arm64-v8a-release.apk` | ARM64 (`arm64-v8a`) | **推荐**：内置官方 Alist v3 内核，适用于绝大多数新款 64 位智能电视与电视盒子 | 76.9 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-arm64-v8a-release.apk) |
+| `AlistTV-v0.1.16-armeabi-v7a-release.apk` | ARMv7 (`armeabi-v7a`) | 内置官方 Alist v3 内核，适用于老款 32 位安卓智能电视与电视盒子 | 73.4 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-armeabi-v7a-release.apk) |
+| `AlistTV-v0.1.16-x86_64-release.apk` | x86_64 | 内置官方 Alist v3 内核，适用于 x86 架构电视盒子、安卓模拟机或 x86 设备 | 81.2 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-x86_64-release.apk) |
+| `AlistTV-v0.1.16-storeClient-universal-release.apk` | 全架构通用 (`universal`) | **纯客户端版**：不含内置 Alist 内核，仅外接已有 Alist 服务器，适合 NAS / 软路由用户 | 144.9 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-v0.1.16-storeClient-universal-release.apk) |
 
 ::: info 版本选择建议
 - **大多数用户优先下载 `arm64-v8a` 版**；如果安装时提示不兼容，改用 `armeabi-v7a` 版即可。
@@ -41,8 +41,8 @@ star: true
 - **手机扫码极速挂载**：电视端自动生成局域网二维码与一次性安全 PIN 码（支持访问 `http://alist-tv.local:18080`），用手机浏览器扫码即可完成网盘挂载、夸克扫码登录、媒体库目录勾选与快照备份，告别遥控器繁琐输入。
 - **客厅 10-Foot 影院级海报墙**：基于 Jetpack Compose for TV 原生开发，深度适配遥控器方向键操控，支持动态氛围光 Hero 展台、多维分类筛选、多网盘同片自动聚合与版本切换、分季选集与继续观看。
 - **防风控智能刮削引擎**：提供官方无状态元数据加速服务（**需付费使用**，免填 TMDB Key），同时也完全支持在设置中自由切换为**自定义兼容刮削服务器**、**直连 TMDB API** 或优先读取本地 `.nfo` / 海报；按网盘源独立限流防风控，支持一键手动修正刮削并永久锁定。
-- **双核专业播放器与 4K 流畅解码**：内置 **libmpv 影院内核** 与 **Media3 (ExoPlayer)** 双播放引擎热切，支持硬解 / 软解切换、倍速播放、内封 / 外挂字幕以及在线字幕搜索下载；遇到网盘 302 直链过期时自动无感刷新并恢复播放进度。
-- **本地持久化与轻 NAS 能力**：支持 Android TV 前台服务托管、配置本地持久化与一键快照备份，可兼作局域网轻量 Alist 节点。
+- **三核专业播放器与 4K 流畅解码**：内置 **libmpv 影院内核**、**libVLC 全能内核（MediaCodec 零拷贝直出 + HDMI 音频源码透传）** 与 **Media3 (ExoPlayer)** 三播放引擎热切，支持硬解 / 软解切换、倍速播放、内封 / 外挂字幕以及在线字幕搜索下载；遇到网盘 302 直链过期时自动无感刷新并恢复播放进度。
+- **本地持久化与轻 NAS / WebDAV 共享**：支持 Android TV 前台服务托管、配置本地持久化与一键快照备份，可兼作局域网轻量 Alist 节点，并支持一键开启「局域网 WebDAV 访客免密只读」。
 
 ::: tip 关于刮削服务器与费用说明
 - **官方刮削服务器需要付费**：App 内置的官方元数据刮削加速服务（免填 TMDB Key、高速图床缓存等）属于付费服务。
