@@ -22,21 +22,21 @@ No separate NAS or Docker setup is required—mount local movie/music folders or
 
 ## Download
 
-Latest version: Windows **`v1.0.3`** (with built-in native `mpv` 4K/HDR/Dolby hardware decoder & Ed25519 online auto-update) / macOS **`v1.0.1`**. Choose the package for your operating system:
+Latest version: **`v1.0.3`** (macOS is Developer ID signed & Apple notarized; Windows bundles native `mpv` hardware decoding; both support Ed25519 online auto-update). Choose the package for your operating system:
 
 | Filename | OS / Architecture | Description | Size | Download |
 | --- | --- | --- | --- | --- |
+| `AlistTV-PC-v1.0.3-macOS-arm64.dmg` | macOS (Apple Silicon `arm64`) | **Recommended for Mac**: For M1 / M2 / M3 / M4 Macs, Apple Developer ID signed & notarized, embedded Alist v3.70.0 core & online auto-update | 32.4 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-macOS-arm64.dmg) |
 | `AlistTV-PC-v1.0.3-Windows-x64-setup.exe` | Windows 10 / 11 (`x64`) | **Recommended for Windows**: Standard installer with bundled native `mpv` hardware decoder, Alist v3.70.0 core & online auto-update | 60.1 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-setup.exe) |
 | `AlistTV-PC-v1.0.3-Windows-x64-portable.zip` | Windows 10 / 11 (`x64`) | Portable edition: extract and run with bundled native `mpv` hardware decoder & embedded Alist v3.70.0 Go core | 80.5 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-portable.zip) |
-| `AlistTV-PC-v1.0.1-macOS-arm64.dmg` | macOS (Apple Silicon `arm64`) | **Recommended for Mac**: For M1 / M2 / M3 / M4 Macs with embedded Alist v3.70.0 core | 32.5 MB | [Download](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-macOS-arm64.dmg) |
 
 ::: info Installation Notes
+- **macOS**: Signed with an Apple **Developer ID Application** certificate and **Apple notarized** (with stapled ticket)—simply open the DMG, drag `Alist-TV` to Applications, and launch directly with no Gatekeeper warning.
 - **Windows**: Native `mpv` hardware decoding (`mpv.exe` + Direct3D shaders) is bundled out of the box—no manual `winget` installation needed. If Microsoft Defender SmartScreen shows a prompt, click **More info → Run anyway**.
-- **macOS**: If Gatekeeper warns that the developer cannot be verified on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -cr /Applications/Alist-TV.app`.
 - **SHA-256 Checksums**:
+  - `AlistTV-PC-v1.0.3-macOS-arm64.dmg`: `cd65ed7f8644ae57d68afa51dc18b0c7d68308185eb736b04d065fcd08767a2a`
   - `AlistTV-PC-v1.0.3-Windows-x64-setup.exe`: `467b744df3a07ccc2a7c9be83c686273de70f9caa807722a065b88f73edddf40`
   - `AlistTV-PC-v1.0.3-Windows-x64-portable.zip`: `e416a7093e8304f172b8223e843213420439e6cbc7860939219a9f3be82ebac6`
-  - `AlistTV-PC-v1.0.1-macOS-arm64.dmg`: `9a5611946053cf92e60e4c656666dbd68bffc5bf8cd8af3c7c6ce36560967cf7`
 :::
 
 ## Key Features

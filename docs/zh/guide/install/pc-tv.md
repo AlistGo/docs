@@ -22,21 +22,21 @@ star: true
 
 ## 下载
 
-当前最新版本：Windows **`v1.0.3`**（直接内置原生 `mpv` 4K/HDR/杜比硬解引擎，支持 Ed25519 在线自动更新）/ macOS **`v1.0.1`**。请根据操作系统选择对应安装包：
+当前最新版本：**`v1.0.3`**（macOS 已通过 Apple Developer ID 官方签名与公证；Windows 直接内置原生 `mpv` 硬解引擎；双端均支持 Ed25519 在线自动更新）。请根据操作系统选择对应安装包：
 
 | 文件名 | 适用系统 / 架构 | 版本说明 | 大小 | 下载地址 |
 | --- | --- | --- | --- | --- |
+| `AlistTV-PC-v1.0.3-macOS-arm64.dmg` | macOS (Apple Silicon `arm64`) | **推荐 Mac**：适用于 M1 / M2 / M3 / M4 芯片 Mac，已通过 Apple 签名与公证，内置 Alist v3.70.0 内核与在线自动更新 | 32.4 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-macOS-arm64.dmg) |
 | `AlistTV-PC-v1.0.3-Windows-x64-setup.exe` | Windows 10 / 11 (`x64`) | **推荐 Windows**：标准安装向导，内置原生 `mpv` 硬解引擎与 Alist v3.70.0 内核，支持在线自动更新 | 60.1 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-setup.exe) |
 | `AlistTV-PC-v1.0.3-Windows-x64-portable.zip` | Windows 10 / 11 (`x64`) | 绿色便携版：免安装解压即用，内置原生 `mpv` 硬解引擎与 Alist v3.70.0 Go 内核 | 80.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.3-Windows-x64-portable.zip) |
-| `AlistTV-PC-v1.0.1-macOS-arm64.dmg` | macOS (Apple Silicon `arm64`) | **推荐 Mac**：适用于 M1 / M2 / M3 / M4 芯片 Mac，内置 Alist v3.70.0 内核 | 32.5 MB | [立即下载](https://alist.bugotech.cn/downloads/AlistTV-PC-v1.0.1-macOS-arm64.dmg) |
 
 ::: info 安装提示
+- **macOS**：已使用 Apple **Developer ID Application** 证书签名并通过 **Apple 官方公证**（已装订公证票据），双击 DMG 拖入「应用程序」即可直接打开，不会再提示「已损坏 / 无法验证开发者」。
 - **Windows**：安装版与便携版均已直接内置原生 `mpv` 硬解引擎（含 Direct3D 着色器依赖），开箱即播 4K/HEVC/MKV/HDR 与杜比音频，无需手动安装。若 Microsoft Defender SmartScreen 提示未识别应用，点击「更多信息 → 仍要运行」即可。
-- **macOS**：首次打开如提示「无法验证开发者 / 已损坏」，请在「系统设置 → 隐私与安全性」中点击「仍要打开」，或在终端执行 `xattr -cr /Applications/Alist-TV.app`。
 - **SHA-256 校验值**：
+  - `AlistTV-PC-v1.0.3-macOS-arm64.dmg`：`cd65ed7f8644ae57d68afa51dc18b0c7d68308185eb736b04d065fcd08767a2a`
   - `AlistTV-PC-v1.0.3-Windows-x64-setup.exe`：`467b744df3a07ccc2a7c9be83c686273de70f9caa807722a065b88f73edddf40`
   - `AlistTV-PC-v1.0.3-Windows-x64-portable.zip`：`e416a7093e8304f172b8223e843213420439e6cbc7860939219a9f3be82ebac6`
-  - `AlistTV-PC-v1.0.1-macOS-arm64.dmg`：`9a5611946053cf92e60e4c656666dbd68bffc5bf8cd8af3c7c6ce36560967cf7`
 :::
 
 ## 核心特性
