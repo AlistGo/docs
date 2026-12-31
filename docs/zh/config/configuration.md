@@ -146,6 +146,10 @@ star: true
     "enable": false,
     "listen": ":5222"
   },
+  "mcp": {
+    "enable": false,
+    "port": 5248
+  },
   "last_launched_version": "AList version"
 }
 ```
@@ -610,3 +614,21 @@ temp_dir 为 alist 独占的临时文件夹，为避免程序中断产生垃圾�
 - `listen`：端口号
 
 其它说明：[点击查看](../guide/advanced/ftp.md)
+
+<br/>
+
+
+
+### **mcp**
+
+```json
+  "mcp": {
+    "enable": false,
+    "port": 5248
+  }
+```
+
+- `enable`：**MCP**（Model Context Protocol）Streamable HTTP 服务是否启用，默认未启用
+- `port`：监听端口号，默认 `5248`（设为 `-1` 禁用）
+
+功能介绍与接入方式：[点击查看](../guide/advanced/mcp.md)

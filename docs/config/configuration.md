@@ -146,6 +146,10 @@ After modifying the configuration file, restart AList for changes to take effect
     "enable": false,
     "listen": ":5222"
   },
+  "mcp": {
+    "enable": false,
+    "port": 5248
+  },
   "last_launched_version": "AList version"
 }
 ```
@@ -609,3 +613,21 @@ Other instructions: [Click to view](../guide/advanced/ftp.md)
 - `listen`: port number
 
 Other instructions: [Click to view](../guide/advanced/ftp.md)
+
+<br/>
+
+
+
+### **mcp**
+
+```json
+  "mcp": {
+    "enable": false,
+    "port": 5248
+  }
+```
+
+- `enable`: Whether the **MCP** (Model Context Protocol) Streamable HTTP server is enabled (`false` by default)
+- `port`: Listening port (`5248` by default; set to `-1` to disable)
+
+Feature guide & setup: [Click to view](../guide/advanced/mcp.md)
