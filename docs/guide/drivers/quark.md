@@ -36,6 +36,12 @@ If you enable `Use transcoding address`, AList can return Quark's transcoded vid
 
 ## **Quark Cloud**
 
+### **Sign in with QR code**
+
+Requires an AList version with sign-in on the storage page ([AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)). On the page where you add or edit the storage, click **Sign in with QR code** in the sign-in panel at the top of the form, then scan the QR code with the Quark app and confirm. `Cookie` is filled in and the storage is saved as soon as you are signed in.
+
+If you cannot scan, fill in the Cookie by hand as described below.
+
 ### **Cookie**
 
 Press F12 to open "Debug", select "Network", select any request on the left, and find the one with the `Cookie` parameter.

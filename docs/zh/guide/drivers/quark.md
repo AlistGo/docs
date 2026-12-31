@@ -36,6 +36,12 @@ star: true
 
 ## **夸克网盘**
 
+### **扫码登录**
+
+需要包含存储页登录的 AList 版本（[AlistGo/alist#9715](https://github.com/AlistGo/alist/pull/9715)）。在添加或编辑存储的页面，点击表单顶部登录面板中的 **扫码登录**（Sign in with QR code），用夸克 App 扫描二维码并确认。登录成功后 `Cookie` 会自动填写，存储也会自动保存。
+
+不方便扫码时，按下面的方法手动填写 Cookie。
+
 ### **Cookie**
 
 按F12打开“调试”，选中“网络”，随意在左侧选择请求，找到携带 `Cookie` 参数的就可以
